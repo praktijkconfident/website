@@ -42,7 +42,7 @@ export default function OverMijPage() {
               </a>
               <a href="https://praktijkconfident.clientomgeving.nl/afspraak-maken" target="_blank" rel="noopener noreferrer"
                 className="inline-block border border-primair text-primair font-bold px-8 py-3 rounded-full hover:bg-primair hover:text-wit transition-colors">
-                Twijfel je? Bel gratis 15 min
+                Twijfel je? Bel gratis
               </a>
             </div>
           </div>

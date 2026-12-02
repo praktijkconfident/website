@@ -38,7 +38,7 @@ const stappen = [
   {
     nr: '1',
     titel: 'Twijfel je nog? Bel gratis',
-    tekst: 'Weet je nog niet of dit bij je past? Plan een gratis belafspraak van 15 minuten. Je vertelt kort wat er speelt en je stelt je vragen. Vrijblijvend.',
+    tekst: 'Weet je nog niet of dit bij je past? Plan een gratis belafspraak. Je vertelt wat er speelt en je stelt je vragen. Het is geheel vrijblijvend.',
   },
   {
     nr: '2',
@@ -181,7 +181,7 @@ const vragen = [
   },
   {
     v: 'Hoe begin ik?',
-    a: 'Weet je dat je aan jezelf wilt werken? Dan start je met een intake van 90 minuten (€142,50). Twijfel je nog? Plan dan eerst een gratis belafspraak van 15 minuten.',
+    a: 'Weet je dat je aan jezelf wilt werken? Dan start je met een intake van 90 minuten (€142,50). Twijfel je nog? Plan dan eerst een gratis belafspraak.',
   },
   {
     v: 'Kies ik voor 3 of 6 maanden?',
@@ -229,7 +229,7 @@ export default function HomePage() {
               </a>
               <a href={AFSPRAAK_URL} target="_blank" rel="noopener noreferrer"
                 className="inline-block border border-primair text-primair font-bold px-8 py-3 rounded-full hover:bg-primair hover:text-wit transition-colors">
-                Twijfel je? Bel gratis 15 min
+                Twijfel je? Bel gratis
               </a>
             </div>
             <p className="text-tekst/60 text-sm mb-8 reveal">
@@ -370,7 +370,7 @@ export default function HomePage() {
             </a>
             <a href={AFSPRAAK_URL} target="_blank" rel="noopener noreferrer"
               className="inline-block border border-primair text-primair font-bold px-8 py-3 rounded-full hover:bg-primair hover:text-wit transition-colors">
-              Gratis belafspraak (15 min)
+              Gratis belafspraak
             </a>
           </div>
         </div>
@@ -548,8 +548,8 @@ export default function HomePage() {
           </h2>
           <p className="text-wit/80 leading-relaxed mb-8 reveal">
             Weet je dat je aan jezelf wilt werken? Plan dan een intake. Twijfel je nog? In een
-            gratis telefonisch overleg van 15 minuten kijken we samen wat jij nodig hebt.
-            Vrijblijvend.
+            gratis telefonisch overleg kijken we samen wat jij nodig hebt.
+            Het is geheel vrijblijvend.
           </p>
           <div className="flex flex-wrap justify-center gap-4 reveal">
             <a href={AFSPRAAK_URL} target="_blank" rel="noopener noreferrer" className="hero-btn mt-0!">
@@ -557,7 +557,7 @@ export default function HomePage() {
             </a>
             <a href={AFSPRAAK_URL} target="_blank" rel="noopener noreferrer"
               className="inline-block border-2 border-titelkleur text-titelkleur font-semibold px-8 py-3 rounded-full hover:bg-titelkleur/10 transition-colors">
-              Gratis belafspraak (15 min)
+              Gratis belafspraak
             </a>
           </div>
         </div>

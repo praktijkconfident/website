@@ -182,7 +182,7 @@ export default function AanbodPage() {
             <p className="text-tekst/70 mt-5">
               Twijfel je nog? Plan dan eerst een{' '}
               <a href="https://praktijkconfident.clientomgeving.nl/afspraak-maken" target="_blank" rel="noopener noreferrer" className="text-primair font-semibold underline">
-                gratis belafspraak van 15 minuten
+                gratis belafspraak
               </a>.
             </p>
           </div>
