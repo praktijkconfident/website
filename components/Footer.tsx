@@ -22,6 +22,7 @@ export default function Footer() {
             Dille 23, 5063 EE Oisterwijk
           </p>
           <div className="mt-5 inline-block bg-wit rounded-xl px-4 py-3">
+            <p className="text-primair text-xs font-bold mb-1">Gemiddelde beoordeling van mijn cliënten</p>
             <ReviewsWidget />
           </div>
         </div>

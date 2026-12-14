@@ -157,3 +157,11 @@ body {
   aspect-ratio: 3 / 4;
   object-position: center top;
 }
+
+/* MijnDiAd reviewwidget: toon de score als "4,9/5" */
+.md-reviews-average .md-review-average-score::after {
+  content: "/5";
+  font-size: 0.7em;
+  margin-left: 1px;
+  opacity: 0.85;
+}
