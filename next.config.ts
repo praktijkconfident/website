@@ -1,6 +1,11 @@
 import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
+  async rewrites() {
+    return [
+      { source: '/lijfwijs', destination: '/lijfwijs/index.html' },
+    ];
+  },
   async redirects() {
     return [
       {

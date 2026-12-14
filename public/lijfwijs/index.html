@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lijfwijs</title>
+<meta name="claude:search" content="Lijfwijs, van klacht naar kracht: een kaartenset met 100 kaarten over veel voorkomende klachten en spanningen in het lichaam. Elke kaart laat zien wat je opmerkt, wat het kan dragen, welke chakra, kristal, thee en essentiële olie passen, en een ritueel, met een zittende figuur waarop chakra en pijnplek staan. Je kunt zoeken, filteren en een kaart trekken. Rustige stijl in donkergroen, goud en crème, vergelijkbaar met een orakel- of inzichtkaartenset.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f4ec,#16201c);--card:light-dark(#fffdf7,#1f2c27);--ink:light-dark(#22302a,#ece6d6);--soft:light-dark(#5b6a62,#b5b8a8);--green:#2d4a3e;--gold:#c9a84c;--line:light-dark(#e3dccb,#33433b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--green);color:#f7f4ec;padding:48px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(38px,6vw,58px)}
+.hero h1 em{color:var(--gold);font-style:italic;font-weight:500;display:block}
+.by{font-size:14px;color:#cfd3c6;margin-top:8px;letter-spacing:.02em}
+.hero p{max-width:34em;color:#dcd8c8;margin:14px 0 0}.hero p+p{margin-top:10px}.nums{margin-top:22px}
+.nums{display:flex;flex-wrap:wrap;gap:28px}
+.nums b{display:block;font:600 40px/1 "Cormorant Garamond",serif;color:var(--gold)}
+.nums span{font-size:14px;color:#cfd3c6;display:block;max-width:12em;line-height:1.3}
+.draw{margin-top:26px;background:var(--gold);color:#1f2c27;border:0;border-radius:999px;padding:13px 26px;font-weight:500;min-height:44px}
+.draw:hover{background:#d8ba62}
+.steps{background:#f7f4ec;color:#22302a;border-radius:18px;padding:26px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.steps h3{font-size:26px;margin-bottom:4px}
+.steps small{color:#5b6a62}
+.steps ol{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:12px}
+.steps li{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:start}
+.steps i{font-style:normal;width:36px;height:36px;border-radius:50%;background:var(--green);color:var(--gold);display:grid;place-items:center;font:600 20px "Cormorant Garamond",serif}
+.steps li b{display:block}
+.steps li span{font-size:14px;color:#5b6a62}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="hero"><div class="wrap">
+ <div>
+  <h1>Lijfwijs <em>van klacht naar kracht</em></h1>
+  <div class="by">Een kaartenset van Confident Feel by Praktijk Confident</div>
+  <p>Je lijf weet vaak eerder dan je hoofd dat iets te veel is. Een kaak die klemt, een knoop in je maag, een nacht wakker liggen. Het zijn geen vijanden. Het zijn signalen.</p>
+  <p>Deze kaarten helpen je om die signalen te leren lezen. Je ontdekt wat er onder een klacht kan liggen en wat je zelf kunt doen om weer in je kracht te komen. Rustig, liefdevol en in je eigen tempo.</p>
+  <div class="nums"><div><b>100</b><span>kaarten met veel voorkomende klachten</span></div></div>
+  <button class="draw" id="draw">Trek een kaart</button>
+ </div>
+ <div class="steps">
+  <h3>Zo werk je met een kaart</h3><small>Van wat je voelt naar wat je kunt doen</small>
+  <ol>
+   <li><i>1</i><div><b>Wat je opmerkt</b><span>Wat voel je in je lijf, en wanneer?</span></div></li>
+   <li><i>2</i><div><b>Wat het kan dragen</b><span>Welke emotie of spanning kan eronder liggen?</span></div></li>
+   <li><i>3</i><div><b>Wat je ondersteunt</b><span>Het chakra, een kristal, een thee en een olie.</span></div></li>
+   <li><i>4</i><div><b>Je ritueel</b><span>Een kleine, haalbare oefening voor vandaag.</span></div></li>
+  </ol>
+ </div>
+</div></header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:14px 0}
+.bar .wrap{display:grid;gap:10px}
+.search{width:100%;max-width:420px;font:16px Jost,sans-serif;padding:11px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:44px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font-size:14px;min-height:40px;display:flex;align-items:center;gap:7px}
+.chip[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#f7f4ec}
+.dot{width:11px;height:11px;border-radius:50%;flex:none}
+.count{font-size:14px;color:var(--soft)}
+@media(max-width:900px){.bar{position:static}}
+</style>
+<nav class="bar" aria-label="Filters"><div class="wrap">
+ <input class="search" id="q" type="search" placeholder="Zoek op klacht, gevoel, kristal, thee of olie…" aria-label="Zoeken">
+ <div class="chips" id="zones" role="group" aria-label="Lichaamszones"></div>
+ <div class="chips" id="chakras" role="group" aria-label="Chakra's"></div>
+ <div class="count" id="count"></div>
+</div></nav>
+
+<style>
+main{padding:28px 0 56px}
+.zone{margin-bottom:38px}
+.zone h2{font-size:clamp(28px,3.6vw,36px);color:light-dark(var(--green),#e6d6a4);border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:16px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.zone h2 small{font:14px Jost,sans-serif;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.mini{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;color:var(--ink);display:flex;flex-direction:column;gap:8px;transition:transform .15s,box-shadow .15s;min-height:150px}
+.mini:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(45,74,62,.14)}
+.mini .no{font-size:13px;color:var(--soft)}
+.mini h3{font-size:23px}
+.mini p{margin:0 0 auto;font-size:14px;color:var(--soft);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mini .ck{font-size:13px;display:flex;align-items:center;gap:7px}
+.empty{padding:40px 0;color:var(--soft)}
+</style>
+<main><div class="wrap" id="list"></div></main>
+
+<style>
+.chk{background:var(--green);color:#f7f4ec;padding:48px 0}
+.chk h2{font-size:clamp(30px,4vw,42px);margin-bottom:8px}
+.chk>.wrap>p{color:#cfd3c6;max-width:40em;margin:0 0 24px}
+.chkgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.ch{border-radius:14px;padding:16px;background:rgba(255,255,255,.06);border-left:6px solid}
+.ch h3{font-size:24px}
+.ch p{margin:4px 0 0;font-size:14px;color:#dcd8c8}
+.ch button{margin-top:10px;background:none;border:1px solid rgba(255,255,255,.3);color:#f7f4ec;border-radius:999px;padding:6px 14px;font-size:13px;min-height:36px}
+</style>
+<section class="chk"><div class="wrap">
+ <h2>De zeven chakra's in het kort</h2>
+ <p>Elke kaart verwijst naar één chakra. Zie het als een plek in je lijf met een eigen thema. Zo zie je sneller welke kant van jou om aandacht vraagt.</p>
+ <div class="chkgrid" id="chk"></div>
+</div></section>
+
+<style>
+.oil{background:light-dark(#f1e8cf,#2a3530);padding:40px 0}
+.oil .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+.oil h2{font-size:clamp(28px,3.6vw,38px);color:light-dark(var(--green),#e6d6a4);margin-bottom:8px}
+.oil p{margin:0;max-width:40em}
+.oil a{display:inline-flex;align-items:center;min-height:44px;background:var(--green);color:#f7f4ec;text-decoration:none;border-radius:999px;padding:12px 24px;font-weight:500}
+.oil a:hover{background:#3a5c4e}
+@media(max-width:700px){.oil .wrap{grid-template-columns:1fr}}
+</style>
+<section class="oil"><div class="wrap">
+ <div><h2>Vragen over essentiële oliën?</h2>
+ <p>Welke olie past bij jou, hoeveel gebruik je en waar let je op? Neem gerust contact met mij op voor persoonlijk advies. Ik geef ook workshops waarin je leert hoe je essentiële oliën veilig en met vertrouwen inzet, thuis en in je dagelijks leven.</p>
+ <p style="margin-top:10px;font-size:14px;color:var(--soft)">Mail naar <b style="color:var(--ink)">info@praktijkconfident.nl</b> · Sandra Pelkmans, Praktijk Confident</p></div>
+ <a target="_blank" rel="noopener" href="mailto:info@praktijkconfident.nl?subject=Vraag%20over%20essenti%C3%ABle%20oli%C3%ABn">Stuur een mail</a>
+</div></section>
+
+<style>
+footer{padding:32px 0 48px;font-size:14px;color:var(--soft)}
+footer p{max-width:60em;margin:0 0 10px}
+</style>
+<footer><div class="wrap">
+ <p><b>Goed om te weten.</b> Deze kaarten zijn bedoeld om bewust stil te staan bij je lijf en je gevoel. Ze vervangen geen arts, diagnose of behandeling. Heb je klachten die blijven, heftig zijn of je zorgen baren? Ga dan altijd langs je huisarts.</p>
+ <p>Ben je zwanger, geef je borstvoeding of gebruik je medicijnen? Overleg dan eerst met je huisarts of apotheek voordat je kruidenthee zoals salie, valeriaan, passiebloem of kurkuma gaat drinken.</p>
+ <p><b>Over de oliën.</b> Verdun oliën altijd in een plantaardige draagolie voordat je ze op je huid gebruikt. Houd ze weg van je ogen, slijmvliezen en oren van binnen. Gebruik citrusoliën niet op huid die binnen 72 uur in de zon of onder uv-licht komt. Ben je zwanger, geef je borstvoeding of ben je onder behandeling? Overleg dan eerst met je arts of verloskundige. Houd oliën buiten bereik van kinderen, en let op bij katten.</p>
+ <p>© Praktijk Confident · Sandra Pelkmans · Oisterwijk</p>
+</div></footer>
+
+<style>
+dialog{border:0;padding:0;border-radius:22px;max-width:620px;width:calc(100% - 28px);background:var(--card);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(22,32,28,.6)}
+.dhead{background:var(--green);color:#f7f4ec;padding:26px 28px 22px;position:relative}
+.dhead .no{font-size:13px;color:#cfd3c6}
+.dhead h2{font-size:clamp(32px,5vw,42px);margin-top:4px}
+.dhead .ck{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font-size:14px;color:var(--gold)}
+.x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.1);color:#f7f4ec;font-size:22px}
+.dbody{padding:22px 28px 10px;display:grid;gap:18px}
+.dtop{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:18px;align-items:start}
+.fig{background:var(--bg);border-radius:14px;padding:8px 6px 6px;text-align:center}
+.fig svg{width:100%;height:auto;display:block}
+.fig small{display:block;font-size:12px;color:var(--soft);line-height:1.35;margin-top:4px}
+.leg{display:flex;flex-direction:column;gap:3px;margin-top:6px;font-size:12px;color:var(--soft);text-align:left}
+.leg span{display:flex;align-items:center;gap:6px}
+.pulse{animation:pl 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pl{50%{opacity:.35;transform:scale(1.5)}}
+.sup{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.sup div{display:flex;gap:10px;align-items:center}
+.sup svg{flex:none;width:34px;height:40px}
+.ol{font-size:14px;margin-top:8px;background:light-dark(#eef2ec,#24312b);border-radius:10px;padding:10px 12px}
+.ol b{font-weight:500}
+.st{display:grid;grid-template-columns:38px 1fr;gap:14px}
+.st i{font-style:normal;width:38px;height:38px;border-radius:50%;border:1.5px solid var(--gold);color:light-dark(var(--green),var(--gold));display:grid;place-items:center;font:600 21px "Cormorant Garamond",serif}
+.st h4{margin:4px 0 2px;font:500 13px Jost,sans-serif;color:var(--soft)}
+.st p{margin:0}
+.sup{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:6px}
+.sup div{background:var(--bg);border-radius:10px;padding:10px}
+.sup small{display:block;font-size:12px;color:var(--soft)}
+.sup b{font-weight:500;font-size:15px}
+.rit{background:light-dark(#f3ecd7,#2a3530);border-radius:12px;padding:12px 14px}
+.dnav{display:flex;justify-content:space-between;gap:8px;padding:14px 28px 22px}
+.dnav button{border:1px solid var(--line);background:none;color:var(--ink);border-radius:999px;padding:9px 18px;min-height:44px}
+.dnav .draw{margin:0;border:0;color:#1f2c27;background:var(--gold)}
+@media(max-width:520px){.dtop{grid-template-columns:1fr;gap:12px}.fig{max-width:260px;margin:0 auto}.dbody,.dhead{padding-left:20px;padding-right:20px}.dnav{padding:12px 20px 20px}}
+</style>
+<dialog id="dlg" aria-labelledby="dt">
+ <div class="dhead"><div class="no" id="dn"></div><h2 id="dt"></h2><div class="ck" id="dc"></div><button class="x" id="dx" aria-label="Sluiten">×</button></div>
+ <div class="dbody" id="db"></div>
+ <div class="dnav"><button id="prev">← Vorige</button><button class="draw" id="draw2">Trek een kaart</button><button id="next">Volgende →</button></div>
+</dialog>
+
+<script>
+const ZONES = ["Hoofd","Kaak & mond","Ogen & oren","Keel & nek","Schouders","Armen & handen","Borst & hart","Maag & spijsvertering","Onderbuik & bekken","Rug","Heupen, benen & voeten","Huid, slaap & hele lijf"];
+
+const CHAKRAS = {
+ 1:{naam:"Wortelchakra",kleur:"#a8423a",thema:"Veiligheid, gronding, vertrouwen in je basis",plek:"Onderkant van je romp"},
+ 2:{naam:"Heiligbeenchakra",kleur:"#c9773a",thema:"Gevoel, plezier, laten stromen",plek:"Onderbuik"},
+ 3:{naam:"Zonnevlechtchakra",kleur:"#c9a84c",thema:"Eigen kracht, grenzen, zelfvertrouwen",plek:"Bovenbuik, onder je ribben"},
+ 4:{naam:"Hartchakra",kleur:"#5f8a5a",thema:"Liefde, verbinding, ontvangen",plek:"Midden van je borst"},
+ 5:{naam:"Keelchakra",kleur:"#4a7a9c",thema:"Je uiten, gehoord worden, je waarheid",plek:"Keel en nek"},
+ 6:{naam:"Derde-oogchakra",kleur:"#4a5288",thema:"Inzicht, overzicht, innerlijk weten",plek:"Tussen je wenkbrauwen"},
+ 7:{naam:"Kruinchakra",kleur:"#7a5a8c",thema:"Rust, overgave, vertrouwen in het grotere geheel",plek:"Bovenop je hoofd"}
+};
+
+// [zone, titel, wat je opmerkt, wat het kan dragen, chakra, kristal, thee, ritueel]
+const KAARTEN = [
+// 0 HOOFD
+[0,"Band rond je hoofd","Een strak, drukkend gevoel rond je voorhoofd en slapen. Vaak aan het eind van een drukke dag.","Alles willen vasthouden en overzien. Het gevoel dat jij alles in je hoofd moet bewaren, zodat niets misgaat.",6,"Amethist","Lavendel","Leg je handen als een kapje over je hoofd. Adem drie keer lang uit door je mond en zeg zachtjes: „Ik mag loslaten wat niet van mij is.”"],
+[0,"Migraine","Bonzende pijn, vaak aan één kant. Licht en geluid zijn ineens te veel.","Overprikkeling en jezelf voorbijlopen. Een lat die zo hoog ligt dat je lijf uiteindelijk zelf op de rem trapt.",6,"Fluoriet","Citroenmelisse","Ga in een donkere kamer liggen met een koele doek op je voorhoofd. Adem vier tellen in en zes tellen uit. Doe niets anders. Dit ís het ritueel."],
+[0,"Pijn op je voorhoofd","Een zwaar, vol gevoel boven je ogen, alsof je hoofd naar voren trekt.","Piekeren en steeds vooruitdenken. Je bent al bij morgen, terwijl je lijf nog in vandaag is.",6,"Sodaliet","Pepermunt","Schrijf drie zorgen op een papiertje. Vraag bij elke zorg: „Kan ik hier vandaag iets aan doen?” Zo nee, vouw het papier dicht en leg het weg."],
+[0,"Druk op je achterhoofd","Een doffe, zware pijn onderaan je schedel, die soms doortrekt naar je nek.","Veel verantwoordelijkheid dragen. Het gevoel dat je het allemaal alleen moet doen.",5,"Blauwe chalcedoon","Kamille","Vouw je handen achter je hoofd, ellebogen wijd. Laat je hoofd zwaar in je handen rusten en vraag jezelf: „Welke last mag ik delen?”"],
+[0,"Duizelig of licht in je hoofd","Een zweverig gevoel, alsof de grond even niet stevig is. Vaak bij opstaan of in drukte.","Weinig gegrond zijn. Veel in je hoofd leven en te snel gaan. Ook herkenbaar in tijden van verandering, zoals de overgang.",1,"Rookkwarts","Gember","Zet je blote voeten op de vloer. Voel je hielen, je tenen, de randen van je voeten. Tel langzaam tot tien en zeg: „Ik sta hier.” Bij aanhoudende duizeligheid: laat het nakijken door je huisarts."],
+[0,"Een hoofd dat niet stopt","Gedachten die blijven malen, ook als je wilt rusten. Lijstjes, gesprekken, scenario’s.","Onrust en alles tegelijk willen regelen. Je hoofd probeert veiligheid te vinden door alles te overdenken.",7,"Bergkristal","Passiebloem","Leg een schrift naast je bed. Schrijf voor het slapen vijf minuten alles op wat in je hoofd zit, zonder te ordenen. Sluit het schrift en zeg: „Het staat op papier, ik hoef het niet meer vast te houden.”"],
+[0,"Wazig hoofd","Moeite met concentreren, woorden die niet komen, alles voelt traag en mistig.","Te lang doorgaan op reserve. Je systeem vraagt om ruimte en minder input. Ook herkenbaar in de overgang.",7,"Seleniet","Rozemarijn","Ga vijf minuten naar buiten zonder telefoon. Kijk naar iets in de verte, een boom of de lucht. Adem rustig en laat je ogen zacht worden."],
+[0,"Pijn bij je slapen","Een kloppend of strak gevoel aan de zijkanten van je hoofd.","Boosheid die je inslikt. Letterlijk op je tanden bijten om de vrede te bewaren.",3,"Blauwe kyaniet","Lindebloesem","Masseer je slapen met je vingertoppen in kleine, langzame rondjes. Zucht na elke vijf rondjes hoorbaar uit. Mag best een beetje luid."],
+// 1 KAAK & MOND
+[1,"Tandenknarsen","’s Ochtends stijve of vermoeide kaken, gevoelige tanden, soms hoofdpijn bij het wakker worden.","Spanning of boosheid die overdag geen plek kreeg. ’s Nachts maalt je lijf verder wat je overdag niet hebt gezegd.",5,"Amazoniet","Kamille","Laat voor het slapen je mond iets openvallen en leg je tong los achter je ondertanden. Masseer je kaakspieren met kleine rondjes en zeg: „Wat ik vandaag niet zei, mag ik morgen zeggen.”"],
+[1,"Kaken op elkaar klemmen","Je merkt overdag dat je tanden op elkaar staan. Je kaak voelt hard en strak.","Doorbijten en volhouden. Jezelf groot houden terwijl het eigenlijk te veel is.",3,"Rhodoniet","Lavendel","Plak een klein briefje op je laptop of spiegel met: kaak los. Elke keer dat je het ziet: tanden los, lippen op elkaar, tong zacht. Eén diepe uitademing."],
+[1,"Pijnlijke plekjes in je mond","Kleine, gevoelige plekjes op je tong of binnenkant van je wangen.","Woorden die scherp zijn en die je toch inhoudt. Iets wat schuurt en geen uitweg vindt.",5,"Aquamarijn","Salie (ook als mondspoeling)","Spoel je mond met lauwe salie-thee. Vraag jezelf ondertussen: „Wat wil ik eigenlijk zeggen, en tegen wie?” Schrijf het op, je hoeft het niet te versturen."],
+[1,"Droge mond","Een droog, plakkerig gevoel in je mond, vaak bij spanning of ’s nachts.","Spanning die je sappen laat opdrogen. Weinig ruimte om te genieten en te proeven van het leven.",2,"Maansteen","Rooibos","Neem een slok water en houd die even in je mond. Proef het echt. Doe dit drie keer, heel langzaam, alsof het de eerste keer is."],
+[1,"Gevoelige tanden","Een scherpe prikkel bij koud of warm, of als je ergens op bijt.","Moeite met knopen doorhakken. Ergens in willen bijten en het toch niet durven.",1,"Hematiet","Groene thee","Kies vandaag één kleine beslissing die je al even uitstelt. Neem hem. Klein is goed genoeg. Voel daarna je voeten op de grond."],
+[1,"Nagel- of lipbijten","Je merkt dat je aan je nagels, lippen of nagelriemen zit, vaak zonder het door te hebben.","Zenuwachtige energie die ergens heen moet. Onzekerheid of iets wel goed genoeg is.",3,"Citrien","Haverstro","Geef je handen een andere taak: een steentje in je zak om aan te voelen. Elke keer als je wilt bijten, pak je het steentje en adem je één keer rustig uit."],
+[1,"Een strak gezicht","Gefronste wenkbrauwen, een gespannen voorhoofd, een glimlach die moeite kost.","Je goed houden. Laten zien dat alles in orde is, ook als dat van binnen anders voelt.",6,"Labradoriet","Rozenblaadjes","Kijk in de spiegel en laat je gezicht helemaal zakken: voorhoofd, wenkbrauwen, wangen, kaak. Kijk jezelf een minuut zacht aan zonder iets te hoeven."],
+// 2 OGEN & OREN
+[2,"Vermoeide, branderige ogen","Ogen die prikken, branden of zwaar voelen, vooral na schermwerk.","Te veel zien en opnemen. Of juist iets niet willen zien wat er wel is.",6,"Lapis lazuli","Venkel","Wrijf je handen warm en leg je handpalmen over je gesloten ogen, zonder te drukken. Blijf een minuut in het donker en adem rustig."],
+[2,"Trillend ooglid","Een klein, hinderlijk trillen van je bovenste of onderste ooglid.","Overprikkeling. Te lang ‘aan’ staan zonder echte pauze.",6,"Sodaliet","Citroenmelisse","Plan vandaag drie micropauzes van twee minuten. Ogen dicht, schouders laag, alleen ademen. Zet ze echt in je agenda."],
+[2,"Snel tranen","Ogen die vollopen bij kleine dingen, een liedje, een gebaar, een opmerking.","Verdriet dat naar boven wil. Gevoel dat al een tijd wacht op ruimte.",4,"Rozenkwarts","Lindebloesem","Geef je tranen tien minuten. Zet een rustig nummer op, leg een hand op je hart en laat komen wat komt. Er hoeft niets opgelost te worden."],
+[2,"Oorsuizen","Een piep, ruis of zoemtoon die je vooral in de stilte hoort.","Overprikkeling. Het gevoel dat je eigenlijk even niets meer wilt horen.",6,"Bergkristal","Rooibos","Zoek vijf minuten echte stilte op. Richt je aandacht op het geluid dat het verst weg is, daarna op het dichtstbij. Laat je huisarts altijd meekijken als het blijft."],
+[2,"Dichte of drukkende oren","Een vol gevoel in je oren, alsof je onder water zit.","Jezelf afsluiten voor wat er gezegd wordt. Een bescherming tegen te veel meningen van anderen.",5,"Blauwe chalcedoon","Gember","Masseer zachtjes de rand van je oorschelpen, van boven naar beneden. Vraag jezelf: „Naar wie wil ik nu even niet luisteren?” Dat mag."],
+[2,"Lichtgevoelig","Fel licht doet pijn of maakt je moe. Je zoekt de schaduw op.","Weinig filter. Je staat wijd open voor alles om je heen en dat kost energie.",7,"Zwarte toermalijn","Kamille","Dim vanavond het licht en steek een kaars aan. Stel je voor dat er een zachte, beschermende laag om je heen ligt. Alleen wat goed voor je is, mag erdoor."],
+[2,"Wazig zien als je moe bent","Je zicht wordt minder scherp aan het eind van de dag.","Onzekerheid over wat er komt. Niet goed vooruit kunnen of willen kijken.",6,"Labradoriet","Groene thee","Kijk een paar minuten naar de horizon of zo ver mogelijk uit het raam. Vraag jezelf: „Wat zie ik voor me als ik aan volgend jaar denk?”"],
+// 3 KEEL & NEK
+[3,"Brok in je keel","Een dik, dichtgeknepen gevoel in je keel, alsof er iets vastzit.","Onuitgesproken woorden of verdriet. Iets wat je wilde zeggen en toch hebt ingeslikt.",5,"Turkoois","Tijm met honing","Neurie een paar minuten op een lage toon. Voel hoe je keel trilt. Laat de toon daarna overgaan in een zachte zucht."],
+[3,"Steeds je keel schrapen","Een kriebel of steeds de neiging om je keel te schrapen.","Iets willen zeggen en het net op tijd inslikken. Twijfel of jouw woorden welkom zijn.",5,"Amazoniet","Tijm","Schrijf de zin op die je de laatste tijd niet hebt uitgesproken. Lees hem hardop voor aan jezelf. Alleen al het horen ervan geeft ruimte."],
+[3,"Schorre stem","Je stem wordt hees of valt weg, zeker na veel praten.","Veel praten voor anderen en weinig voor jezelf. Of het gevoel niet gehoord te worden.",5,"Lapis lazuli","Salie met honing","Gun je stem een uur rust. Schrijf in die tijd op wat je echt belangrijk vindt om te zeggen. Kies daarna één zin om vandaag uit te spreken."],
+[3,"Stijve nek","Moeite om je hoofd te draaien, een strakke, pijnlijke nek.","Star worden. Vasthouden aan één manier en niet meer om je heen durven kijken.",5,"Blauwe kyaniet","Gember","Knik heel langzaam ja, vijf keer. Schud daarna heel langzaam nee, vijf keer. Vraag jezelf: „Waar wil ik eigenlijk ja tegen zeggen, en waar nee?”"],
+[3,"Moeite met slikken","Een dichtgeknepen keel, alsof slikken meer moeite kost.","Iets moeten accepteren wat je eigenlijk niet wilt. Iets ‘moeten slikken’. Houdt het aan, ga dan langs je huisarts.",5,"Chrysocolla","Kamille","Drink je thee met kleine slokjes en neem je tijd. Zeg na elke slok in gedachten: „Ik bepaal zelf wat ik binnenlaat.”"],
+[3,"Spanning onder in je nek","Een hard, zeurend gevoel waar je nek overgaat in je schouders.","Zorgen dragen voor de mensen om je heen. Je hart dat zwaar is voor anderen.",4,"Rozenkwarts","Lavendel","Leg een warme kruik of handdoek in je nek. Noem in gedachten één persoon voor wie je zorgt, en zeg: „Jij mag je eigen weg gaan, ik hoef niet alles voor je te dragen.”"],
+[3,"Hoofd naar voren","Je merkt dat je hoofd voor je lichaam uit hangt, met een gebogen bovenrug.","Jezelf klein maken. Je hoofd gaat vooruit, je lijf komt achteraan.",3,"Citrien","Rooibos","Ga rechtop zitten en stel je voor dat er een draadje aan je kruin zit dat je zacht omhoog trekt. Kin iets naar binnen. Zeg: „Ik mag ruimte innemen.”"],
+[3,"Benauwd rond je hals","Coltruien, sjaals of kettingen voelen ineens beklemmend.","Je beperkt voelen in wat je mag zeggen of laten zien.",5,"Aquamarijn","Pepermunt","Maak je kraag los, leg een hand licht op je sleutelbeenderen en adem naar die plek. Vraag jezelf: „Waar voel ik me op dit moment beperkt?”"],
+// 4 SCHOUDERS
+[4,"Opgetrokken schouders","Je schouders zitten bij je oren zonder dat je het merkt.","Op je hoede zijn. Een lijf dat klaarstaat voor wat er mis kan gaan.",3,"Rookkwarts","Kamille","Trek je schouders bij het inademen zo hoog mogelijk op. Houd even vast. Laat ze bij het uitademen vallen met een hoorbare zucht. Drie keer."],
+[4,"Last op je schouders","Zware, vermoeide schouders, alsof je iets onzichtbaars meedraagt.","Dragen voor anderen. Verantwoordelijkheid die eigenlijk niet allemaal bij jou hoort.",4,"Rozenkwarts","Lindebloesem","Stel je voor dat je een rugzak afdoet en hem voor je neerzet. Kijk erin. Wat is van jou? Wat is van een ander? Leg in gedachten terug wat niet van jou is."],
+[4,"Pijn tussen je schouderbladen","Een zeurende of stekende plek midden in je bovenrug.","Steun missen. Achter je hart ligt een kwetsbare plek die om rugdekking vraagt.",4,"Groene aventurijn","Rozenblaadjes","Ga met je rug tegen een muur staan of zitten. Voel hoe de muur je draagt. Adem naar de plek tussen je schouderbladen en zeg: „Ik word gesteund.”"],
+[4,"Stijve schouder","Je arm niet goed omhoog of naar achteren kunnen bewegen. Laat het ook altijd nakijken.","Vastzitten. Niet durven reiken naar wat je wilt, of iets niet durven loslaten.",4,"Malachiet","Kurkuma","Laat je arm voor je slingeren als een slinger, heel ontspannen. Vraag je ondertussen af: „Waar zou ik naar reiken als ik durfde?”"],
+[4,"Linkerschouder","Klachten die vooral links zitten.","De kant van ontvangen en voelen. Moeite om hulp, zorg of liefde aan te nemen.",2,"Maansteen","Rozenblaadjes","Leg je rechterhand op je linkerschouder. Zeg hardop: „Ik mag ontvangen.” Neem vandaag één aanbod van hulp aan, ook al kun je het zelf."],
+[4,"Rechterschouder","Klachten die vooral rechts zitten.","De kant van doen en presteren. Veel moeten, weinig mogen.",3,"Tijgeroog","Gember","Leg je linkerhand op je rechterschouder. Schrijf drie dingen op die je vandaag moet. Streep er één door of schuif het door naar later."],
+[4,"Knopen in je schouders","Harde, pijnlijke plekken in je schouderspieren.","Opgespaarde stress. Kleine spanningen die zich in de loop van de tijd hebben opgestapeld.",1,"Hematiet","Valeriaan (’s avonds)","Leg een tennisbal tussen je schouder en een muur. Rol rustig over de knoop. Adem uit op het moment dat het gevoelig is."],
+// 5 ARMEN & HANDEN
+[5,"Tintelende handen","Een prikkelend, slapend gevoel in je handen of vingers. Blijft het, laat het dan nakijken.","Onrust. Niet goed weten wat je moet doen, of iets willen vastpakken wat je niet kunt vasthouden.",4,"Groene aventurijn","Citroenmelisse","Schud je handen een minuut flink los. Leg ze daarna stil op je bovenbenen, handpalmen naar boven. Voel wat er nu in je handen gebeurt."],
+[5,"Koude handen","Handen die snel koud zijn, ook als de rest van je lijf warm is.","Je terugtrekken. Warmte en contact missen, of het jezelf niet gunnen.",4,"Carneool","Gember-kaneel","Houd een warme kop thee met beide handen vast. Voel de warmte binnenkomen. Denk aan iemand bij wie je je warm voelt en stuur diegene vandaag een bericht."],
+[5,"Stijve vingers ’s ochtends","Vingers die moeilijk buigen of strak voelen bij het opstaan.","Vasthouden. Moeite met loslaten van iets dat al voorbij is.",1,"Rookkwarts","Kurkuma","Laat ’s ochtends je handen een paar minuten in warm water rusten. Open en sluit ze langzaam. Zeg bij elke keer openen: „Ik laat los.”"],
+[5,"Pijnlijke polsen","Zeurende of stekende pijn in je polsen.","Weinig flexibiliteit. Alles zelf willen doen en het moeilijk vinden om het anders te laten lopen.",3,"Citrien","Brandnetel","Draai je polsen langzaam rond, eerst de ene kant op, dan de andere. Vraag jezelf: „Wat mag vandaag ook op een andere manier dan ik gewend ben?”"],
+[5,"Gebalde vuisten","Je merkt dat je handen tot vuisten zijn geknepen, of je nagels in je handpalm drukken.","Ingehouden boosheid. Kracht die ergens heen wil en geen uitweg vindt.",3,"Rode jaspis","Kamille","Knijp je vuisten zo hard als je kunt, tel tot vijf. Laat los en spreid je vingers wijd. Herhaal drie keer. Vraag jezelf: „Waar ben ik eigenlijk boos over?”"],
+[5,"Klamme handen","Zweterige handpalmen bij spanning, afspraken of gesprekken.","Spanning om te presteren. De wens om het goed te doen en het gevoel bekeken te worden.",3,"Tijgeroog","Salie","Wrijf je handen voor een spannend moment flink tegen elkaar. Leg ze dan op je buik en adem drie keer rustig naar je handen. Zeg: „Ik ben genoeg.”"],
+[5,"Pijnlijke ellebogen","Pijn of stijfheid in je ellebogen, vooral bij strekken.","Moeite met van richting veranderen. Je ruimte niet durven innemen.",3,"Amazoniet","Rooibos","Zet je handen in je zij met je ellebogen breed. Sta zo een minuut. Voel hoeveel ruimte je inneemt en zeg: „Deze ruimte is van mij.”"],
+// 6 BORST & HART
+[6,"Druk op je borst","Een zwaar of beklemmend gevoel midden op je borst. Bij plotselinge of hevige pijn: bel altijd direct een arts.","Verdriet of zorgen die op je drukken. Iets wat zwaar weegt en nog geen woorden heeft.",4,"Rozenkwarts","Lindebloesem","Leg beide handen op je borst. Adem rustig naar je handen. Vraag jezelf: „Wat ligt er op mijn hart?” Luister zonder te oordelen."],
+[6,"Hartkloppingen in rust","Je hart dat ineens snel of onregelmatig klopt terwijl je stil zit. Laat het altijd checken.","Onrust en spanning die geen plek krijgen. Ook herkenbaar in de overgang.",4,"Groene aventurijn","Citroenmelisse","Adem vier tellen in door je neus en zes tellen uit door je neus. Doe dit vijf minuten. De lange uitademing vertelt je lijf dat het veilig is."],
+[6,"Hoog ademen","Je ademt vooral in je borst, kort en snel. Je buik beweegt nauwelijks.","Leven in de overlevingsstand. Je lijf staat aan, ook als er niets dringends is.",4,"Amazoniet","Lavendel","Leg één hand op je borst en één op je buik. Adem zo dat vooral je onderste hand beweegt. Vijf minuten. Dit is de basis van rustig ademen."],
+[6,"Steeds diep willen zuchten","Het gevoel dat je adem niet ‘af’ is, alsof je steeds een diepe zucht nodig hebt.","Iets wat vastzit. Een verlangen dat nog geen ruimte heeft gekregen.",4,"Prehniet","Rozenblaadjes","Zucht bewust en hoorbaar uit, zo lang als je kunt. Vijf keer. Vraag jezelf daarna: „Waar verlang ik eigenlijk naar?”"],
+[6,"Strak rond je ribben","Een gevoel alsof er een band om je ribbenkast zit.","Jezelf inhouden. Niet te veel ruimte willen innemen.",3,"Citrien","Venkel","Leg je handen op de zijkant van je ribben. Adem naar je handen, zodat je ribben naar opzij uitzetten. Voel hoe breed je mag zijn."],
+[6,"Benauwd gevoel","Het gevoel dat je niet genoeg lucht krijgt, vooral in drukke ruimtes.","Weinig ruimte voor jezelf. Je leven is vol met wat anderen nodig hebben.",4,"Chrysocolla","Tijm","Zet een raam wijd open of ga naar buiten. Adem de frisse lucht in en zeg bij het uitademen: „Ik maak ruimte voor mezelf.”"],
+[6,"Gevoelige borsten","Gespannen, gevoelige borsten, soms in een bepaalde fase van je cyclus of in de overgang.","De balans tussen zorgen voor anderen en zorgen voor jezelf. Wat jij geeft, mag jij ook krijgen.",4,"Maansteen","Vrouwenmantel","Smeer je huid in met een fijne olie en doe het met aandacht. Zeg: „Ik zorg ook voor mij.”"],
+[6,"Hartzeer","Een stekend of pijnlijk gevoel rond je hart bij verdriet of verlies. Bij twijfel altijd een arts.","Verlies. Iets of iemand die je mist, of een deel van jezelf dat je achter je laat.",4,"Rhodoniet","Meidoorn","Schrijf een brief aan wie of wat je mist. Schrijf alles op. Lees hem hardop voor en bewaar of verbrand hem. Kies wat goed voelt."],
+// 7 MAAG & SPIJSVERTERING
+[7,"Knoop in je maag","Een strak, samengeknepen gevoel in je bovenbuik.","Angst of spanning. Iets wat eraan komt en waar je tegenop ziet.",3,"Citrien","Kamille","Leg je handen op je bovenbuik. Maak met je handen zachte rondjes met de klok mee. Zeg: „Ik kan dit stap voor stap.”"],
+[7,"Brandend maagzuur","Een branderig gevoel achter je borstbeen of in je maag.","Ergernis of boosheid die je inslikt. Dingen die je ‘dwars zitten’.",3,"Jade","Heemst","Schrijf op wat je de laatste tijd irriteert. Alles mag. Lees het terug en kies één ding waar je een grens bij wilt trekken."],
+[7,"Opgeblazen gevoel","Een volle, strakke buik, ook als je weinig hebt gegeten.","Te veel indrukken die je nog niet hebt verwerkt. Je lijf verteert meer dan alleen eten.",3,"Tijgeroog","Venkel","Masseer je buik met de klok mee, langzaam en met warme handen. Noem in gedachten de indrukken van vandaag en laat ze één voor één zakken."],
+[7,"Misselijk van spanning","Een onrustige maag, soms misselijk, vooral voor iets spannends.","Iets wat je moeilijk kunt accepteren of ‘verteren’.",3,"Jade","Gember","Neem kleine slokjes gemberthee. Ruik eerst bewust aan de kop. Adem uit en zeg: „Ik hoef het niet vandaag helemaal te begrijpen.”"],
+[7,"Geen trek bij spanning","Je vergeet te eten of hebt nergens zin in als het druk is.","Een lijf dat in de overlevingsstand staat. Weinig verbinding met wat je zelf nodig hebt.",2,"Carneool","Kaneel","Zet vandaag een moment in je agenda om rustig te zitten met iets warms. Geen scherm. Alleen jij en je kop."],
+[7,"Trek in zoet","Steeds zin in iets zoets, vooral aan het eind van de dag.","Behoefte aan zoetheid in je leven. Troost, plezier en zachtheid die je ergens anders mist.",2,"Rozenkwarts","Kaneel-rooibos","Vraag jezelf: „Welke zoetheid mis ik vandaag?” Geef jezelf er één: een wandeling, een bloemetje, een warm bad, een lief bericht."],
+[7,"Onrustige darmen","Rommelende darmen, wisselende ontlasting, vaak bij spanning.","Controle willen houden in een onzekere situatie. Weinig vertrouwen dat het goed komt.",2,"Maansteen","Pepermunt","Leg een warme kruik op je buik en ga even liggen. Zeg: „Ik hoef niet alles te regelen. Het mag zich ook vanzelf ontvouwen.”"],
+[7,"Verstopping","Een zwaar, vol gevoel, het stroomt niet.","Vasthouden. Moeite met loslaten van oude dingen, gewoontes of gevoelens.",1,"Rookkwarts","Paardenbloem","Maak een rustige wandeling van twintig minuten. Kies onderweg één ding uit je huis dat je mag wegdoen, en doe dat als je thuiskomt."],
+// 8 ONDERBUIK & BEKKEN
+[8,"Krampen in je onderbuik","Trekkende of krampende pijn laag in je buik.","Gevoelens die niet kunnen stromen. Iets wat je tegenhoudt in plaats van toelaat.",2,"Carneool","Vrouwenmantel","Leg een warme kruik op je onderbuik. Wieg je bekken heel zachtjes heen en weer. Laat je adem meebewegen."],
+[8,"Wisselende cyclus","Een cyclus die onregelmatig wordt, korter of langer, heftiger of juist lichter. Vaak in de overgang.","Een veranderende fase in je leven. Een oude rol die je ontgroeit, een nieuwe die nog vorm krijgt.",2,"Maansteen","Salie","Begin een cyclusdagboekje. Schrijf elke dag één zin over hoe je je voelt. Na een paar maanden zie je je eigen ritme terug."],
+[8,"Opvliegers","Plotselinge golven van warmte, vaak met een rood gezicht of zweten.","Vuur dat naar buiten wil. Ingehouden boosheid of energie, en het loslaten van oude rollen.",3,"Aquamarijn","Salie","Laat koel water over je polsen lopen. Adem rustig uit. Vraag jezelf: „Waar ben ik eigenlijk klaar mee?”"],
+[8,"Zwaar gevoel laag in je buik","Een doffe, zware spanning in je bekken.","Oud verdriet of gevoel dat diep is weggezet. Liever niet voelen.",2,"Oranje calciet","Kamille","Ga op je rug liggen met gebogen knieën. Kantel je bekken langzaam op en neer met je adem. Laat het zachter worden, er hoeft niets."],
+[8,"Vaak moeten plassen bij spanning","Steeds naar het toilet moeten als je gespannen bent. Laat het nakijken als het blijft.","Spanning tussen loslaten en controle houden. Onzekerheid die een uitweg zoekt.",2,"Zonnesteen","Brandnetel","Ga zitten, voeten plat op de grond. Adem drie keer lang uit en voel hoe je zitbotten de stoel raken. Zeg: „Ik ben hier veilig.”"],
+[8,"Gespannen bekkenbodem","Een opgetrokken, vastgehouden gevoel onderin je bekken.","Vasthouden en jezelf beschermen. Een lijf dat zich schrap zet.",1,"Granaat","Lavendel","Adem in. Adem lang uit op een zachte ‘sssh’ en laat tegelijk je bekkenbodem zakken, alsof hij smelt. Vijf keer."],
+[8,"Weinig levenslust","Een vlak gevoel in je buik. Weinig zin, weinig plezier, weinig creativiteit.","Plezier dat ergens onderweg is kwijtgeraakt. Te lang vooral moeten.",2,"Carneool","Rozenblaadjes","Doe vandaag iets puur voor de lol: dansen in de keuken, tekenen, zingen in de auto. Niet om er goed in te zijn. Alleen om te voelen."],
+// 9 RUG
+[9,"Lage rugpijn","Pijn of stijfheid onderin je rug.","Je niet gesteund voelen. Zorgen over geld, je basis of je veiligheid.",1,"Rode jaspis","Gember","Ga op de grond liggen met je benen op een stoel. Voel hoe de vloer je rug draagt. Zeg: „Ik word gedragen.”"],
+[9,"Pijn in je middenrug","Een zeurend of strak gevoel achter je maag.","Schuldgevoel. Steeds achterom kijken naar wat je anders had moeten doen.",3,"Tijgeroog","Kurkuma","Schrijf één ding op waar je jezelf iets kwalijk neemt. Schrijf eronder: „Ik deed wat ik toen kon.” Lees het hardop."],
+[9,"Gebogen bovenrug","Je bovenrug trekt bol, je borst sluit zich.","Je hart beschermen. Jezelf afschermen voor nieuwe pijn.",4,"Rozenkwarts","Lindebloesem","Ga in een deuropening staan, armen tegen de deurposten. Stap zacht naar voren zodat je borst opengaat. Adem naar je hart."],
+[9,"Uitstralende pijn naar je been","Een zeurende of stekende pijn die van je bil naar je been trekt. Laat dit altijd nakijken.","Angst voor de toekomst. Niet weten of je de volgende stap durft te zetten.",1,"Hematiet","Brandnetel","Ga rustig liggen met een kussen onder je knieën. Vraag jezelf: „Welke stap vind ik spannend?” Schrijf het kleinste begin ervan op."],
+[9,"Rugpijn bij lang staan","Je rug gaat zeuren als je lang moet staan of wachten.","Altijd paraat staan. Weinig momenten waarop je echt mag gaan zitten.",1,"Obsidiaan","Rooibos","Ga vanavond tien minuten liggen met je benen tegen de muur omhoog. Geen telefoon. Gewoon even niks."],
+[9,"Gevoelig stuitje","Pijn of gevoeligheid bij het zitten, rond je stuitje.","Oude pijn uit het verleden. Iets wat je basis aan het wankelen bracht.",1,"Zwarte toermalijn","Kamille","Zit op een zacht kussen en wieg zacht heen en weer. Leg een hand op je onderrug en zeg: „Het is nu anders dan toen.”"],
+[9,"Stijve rug bij het opstaan","Je rug voelt ’s ochtends stijf en houterig.","Tegenzin in de dag. Een dag die al vol zit voordat je bent opgestaan.",3,"Citrien","Rozemarijn","Rek je in bed uit als een kat, armen boven je hoofd, tenen lang. Noem één ding waar je vandaag naar uitkijkt, hoe klein ook."],
+[9,"Moe in je flanken","Een vermoeid, koud of krampachtig gevoel aan de zijkanten van je onderrug.","Op reserve leven. Angst en uitputting die zich hebben opgestapeld.",2,"Rookkwarts","Brandnetel","Wrijf je handen warm en leg ze op je onderrug, aan de zijkanten. Laat de warmte naar binnen zakken. Vijf minuten rust, niets meer."],
+// 10 HEUPEN, BENEN & VOETEN
+[10,"Stijve heupen","Je heupen voelen strak of stijf, vooral na stilzitten.","Angst om vooruit te gaan. Een beslissing die je nog niet durft te nemen.",2,"Carneool","Kurkuma","Maak grote, langzame cirkels met je heupen, alsof je een hoepel draait. Vijf keer links, vijf keer rechts. Vraag: „Welke kant wil ik eigenlijk op?”"],
+[10,"Pijnlijke knieën","Pijn of stijfheid in je knieën bij buigen of traplopen.","Moeite met buigen. Vasthouden aan je eigen standpunt, of niet durven toegeven.",1,"Hematiet","Brandnetel","Ga zitten en wrijf je knieën met warme handen. Vraag jezelf: „Waar mag ik wat soepeler in zijn, voor mezelf?”"],
+[10,"Onrustige benen","Kriebelende, onrustige benen, vooral ’s avonds of in bed. Laat ook je bloedwaarden nakijken.","De neiging om weg te willen. Onrust die geen uitweg vindt.",1,"Zwarte toermalijn","Valeriaan","Zet je voeten tien minuten in een teiltje warm water. Wrijf daarna je benen van boven naar beneden uit, alsof je de onrust naar de grond strijkt."],
+[10,"Koude voeten","Voeten die altijd koud zijn, ook onder de dekens.","Weinig gegrond zijn. Veel in je hoofd en weinig in je lijf.",1,"Rode jaspis","Gember","Masseer je voeten voor het slapen met een fijne olie. Druk stevig op je voetzolen en zeg: „Ik kom thuis in mijn lijf.”"],
+[10,"Zware benen","Benen die als lood voelen, alsof elke stap moeite kost.","Met tegenzin ergens heen gaan. Iets wat je doet omdat het moet, niet omdat je het wilt.",1,"Rookkwarts","Paardenbloem","Leg je benen een kwartier omhoog. Vraag jezelf: „Waar ga ik met tegenzin heen?” Kijk of er iets is wat je kunt afzeggen of anders kunt doen."],
+[10,"Kramp in je kuiten","Plotselinge kramp in je kuiten, vaak ’s nachts.","Spanning die niet los wil. Je lijf dat schrikt van wat het overdag heeft vastgehouden.",1,"Hematiet","Kamille","Rek voor het slapen je kuiten: handen tegen de muur, één been naar achteren, hiel op de grond. Dertig tellen per kant. Adem rustig uit."],
+[10,"Pijnlijke voetzolen","Pijn onder je voet of bij je hiel, vooral bij de eerste stappen.","Niet stevig staan in je leven. Weinig steun voelen onder je voeten.",1,"Obsidiaan","Rooibos","Rol je voetzool tien minuten over een bal of een flesje. Sta daarna stil en voel je hele voet de grond raken. Zeg: „Ik sta stevig.”"],
+[10,"Zwikken of onzeker lopen","Je verstapt je makkelijk of voelt je wiebelig.","Twijfel over je richting. Niet zeker weten welke kant je op wilt.",1,"Tijgeroog","Rozemarijn","Sta een minuut op één been, daarna op het andere. Kijk naar een vast punt. Vraag jezelf: „Wat helpt mij om in balans te blijven?”"],
+// 11 HUID, SLAAP & HELE LIJF
+[11,"Jeuk of een reagerende huid","Jeuk, rode plekjes of een huid die snel geprikkeld is.","Irritatie. Iets of iemand die je ‘onder je huid’ zit.",2,"Jade","Goudsbloem","Leg een koel, vochtig doekje op de plek. Vraag jezelf: „Wie of wat zit me dwars?” Schrijf op wat je zou willen zeggen."],
+[11,"Rode vlekken bij spanning","Rode vlekken in je hals of op je borst als je spreekt of bekeken wordt.","Schaamte of het spannend vinden om gezien te worden.",4,"Rhodoniet","Kamille","Kijk in de spiegel en zeg: „Ik mag gezien worden.” Glimlach naar jezelf, ook als het ongemakkelijk voelt. Het wordt makkelijker."],
+[11,"Moe die niet overgaat","Vermoeidheid die niet weggaat na een nacht slapen. Laat het ook altijd nakijken.","Te lang op reserve geleefd. Je lijf vraagt niet om een pauze, maar om een ander ritme.",3,"Carneool","Rozemarijn","Maak twee lijstjes: wat geeft me energie, en wat kost me energie. Haal deze week één ding van de tweede lijst af."],
+[11,"Wakker tussen twee en vier","Je wordt midden in de nacht wakker en ligt te malen.","Piekeren en zorgen die ’s nachts de ruimte nemen. Heel herkenbaar in de overgang.",6,"Amethist","Valeriaan","Leg een amethist naast je bed. Word je wakker: hand op je buik, adem vier tellen in en zes tellen uit. Zeg: „Dit is voor morgen.”"],
+[11,"Moeilijk in slaap vallen","Je ligt lang wakker voordat je in slaap valt.","De dag niet kunnen loslaten. Je systeem staat nog aan.",7,"Lepidoliet","Lavendel-kamille","Noem voor het slapen drie dingen die vandaag goed gingen. Hoe klein ook. Zeg daarna: „De dag is klaar.”"],
+[11,"Trillen van binnen","Een innerlijke onrust, alsof alles in je trilt, ook als je stil zit.","Een zenuwstelsel dat aan staat. Spanning die ergens heen moet.",1,"Zwarte toermalijn","Passiebloem","Sta op en schud je hele lijf twee minuten los: handen, armen, schouders, benen. Sta daarna stil en voel wat er is."],
+[11,"Snel overprikkeld","Geluid, licht, drukte en mensen zijn snel te veel. Je wilt je terugtrekken.","Weinig filter en grenzen die er nog niet zijn. Je neemt veel op van alles om je heen.",7,"Seleniet","Citroenmelisse","Plan elke dag één prikkelarm uur. Geen scherm, geen muziek, geen gesprekken. Een wandeling, een bad, een stoel bij het raam."],
+[11,"Kort lontje","Je schiet sneller uit je slof dan je wilt. Kleine dingen voelen ineens als te veel.","Een emmer die al vol zit. Je hebt lang geslikt en gedragen, en nu is er weinig ruimte meer over.",3,"Amethist","Kamille","Merk je de boosheid opkomen? Zet je voeten stevig neer, adem lang uit door je neus en tel tot tien. Vraag daarna: „Wat heb ik eigenlijk nodig?”"],
+[11,"Nachtzweten","Je wordt ’s nachts wakker met een warm, klam lijf. Vaak in de overgang.","Een lijf dat aan het veranderen is. Oud vuur dat een uitweg zoekt, ook als je overdag alles netjes in de hand houdt.",2,"Maansteen","Salie (afgekoeld)","Leg een koel washandje en een glas water naast je bed. Word je wakker, verfris dan rustig je polsen en nek en zeg: „Mijn lijf mag veranderen.”"],
+[11,"Zwervende gewrichtspijn","Stijve of pijnlijke gewrichten, de ene dag hier, de andere dag daar. Laat het nakijken als het blijft.","Het gevoel dat je stevigheid wankelt. Veel veranderingen tegelijk, waardoor je niet goed weet waar je op kunt bouwen.",1,"Hematiet","Kurkuma met gember","Beweeg elke ochtend al je gewrichten langzaam rond, van je enkels tot je nek. Zeg bij elk gewricht in gedachten: „Dank je dat je me draagt.”"],
+[6,"Sombere dipjes","Een grijze deken over je dag. Weinig zin, weinig kleur. Duurt het langer dan een paar weken, praat er dan over met je huisarts.","Verdriet of vermoeidheid die zich heeft opgestapeld. Een hart dat even geen licht meer ziet.",4,"Zonnesteen","Citroenmelisse","Ga vandaag twintig minuten naar buiten bij daglicht. Schrijf daarna één ding op dat je zag, hoorde of rook en dat je even goed deed."],
+[7,"Middagdip","Na de lunch zakt je energie weg. Je ogen worden zwaar en je hoofd wordt traag.","Een dag die te veel op aan staan draait. Je lijf vraagt om een rustmoment dat je jezelf niet gunt.",3,"Carneool","Groene thee","Ga na de lunch tien minuten wandelen, of ga even liggen met je ogen dicht. Geen scherm. Daarna pas weer door."],
+[11,"Droge huid","Een huid die trekt, schilfert of jeukt. Vaak sterker in de winter of in de overgang.","Weinig zachtheid voor jezelf. Je geeft veel aan anderen en houdt weinig over om jezelf te voeden.",2,"Rozenkwarts","Rozenbottel","Smeer je huid na het douchen in met een fijne olie. Doe het langzaam, alsof je iemand verzorgt van wie je houdt. Want dat doe je ook."],
+[5,"Pijnlijke onderarmen","Een zeurende, vermoeide pijn in je onderarmen, vaak na veel computerwerk.","Te lang doorwerken zonder pauze. Alles zelf willen afmaken voordat je mag stoppen.",3,"Tijgeroog","Brandnetel","Zet elk uur een wekker. Laat je armen dan los langs je lijf hangen, schud ze uit en strek je vingers wijd. Eén minuut is genoeg."],
+[0,"Vergeetachtig","Je loopt een kamer in en weet niet meer waarom. Namen en woorden schieten je niet te binnen. Heel herkenbaar in de overgang.","Een hoofd dat te veel tegelijk vasthoudt. Er is geen plek meer voor wat nieuw binnenkomt.",6,"Fluoriet","Rozemarijn","Schrijf elke ochtend drie dingen op die je vandaag wilt onthouden. De rest mag je loslaten. Vergeet je iets? Lach erom en zeg: „Mijn hoofd ruimt op.”"],
+[3,"Zenuwen bij het praten","Een droge keel, een trillende stem of een rood hoofd als je iets moet zeggen in een groep.","Bang zijn om niet goed genoeg te zijn, of om je echt te laten horen.",5,"Aquamarijn","Lindebloesem","Neurie voor een gesprek een minuut met je lippen op elkaar. Leg een hand op je keel en voel de trilling. Zeg dan zachtjes: „Mijn stem mag er zijn.”"],
+[10,"Tenen die zich vastklauwen","Je merkt dat je tenen krom staan of zich in je schoenen vastgrijpen.","Je vastklampen aan wat vertrouwd is. Weinig vertrouwen dat de grond je draagt.",1,"Rookkwarts","Rooibos","Ga op blote voeten staan en spreid je tenen zo wijd als je kunt. Laat ze daarna los op de grond rusten. Voel hoe de vloer je draagt."]
+];
+
+
+// [olie, zo gebruik je het, pijnplek]
+const EXTRA = [
+["Peppermint","Eén druppel verdund in draagolie op je slapen en in je nek. Blijf weg bij je ogen.","band"],
+["M-Grain","Verdund op je slapen en in je nek, of ruik er rustig aan uit het flesje.","slaap1"],
+["Clarity","Ruik eraan uit het flesje of breng het verdund aan op je voorhoofd.","voorhoofd"],
+["Stress Away","Rol het in je nek en onder aan je schedel.","achterhoofd"],
+["Angelica","Eén druppel verdund onder je voetzolen. Voel je voeten de grond raken.","hoofd"],
+["Australian Kuranya","In de diffuser in je slaapkamer, een half uur voor je gaat slapen.","hoofd"],
+["Rosemary","Overdag in de diffuser, of ruik er even aan uit het flesje.","hoofd"],
+["Juniper","Verdund op je slapen en op je zonnevlecht, net onder je ribben.","slapen"],
+["Valor","Eén druppel verdund op je kaakspieren en in je nek voor het slapen.","kaak"],
+["Aroma Siez","Verdund op je kaakspieren, met kleine rondjes inmasseren.","kaak"],
+["Myrrh","Verdund op je keel, aan de buitenkant. Niet in je mond.","mond"],
+["Tangerine","In de diffuser. Laat de frisse geur je zin in genieten wakker maken.","mond"],
+["Common Sense","Verdund op je borst als je een beslissing moet nemen.","mond"],
+["Cedarwood","Eén druppel in je handpalmen, wrijven en diep ruiken als je wilt gaan bijten.","mond"],
+["Gratitude","Verdund op je hart, voordat je in de spiegel kijkt.","gezicht"],
+["Frankincense","In de diffuser terwijl je je ogen rust geeft. Nooit bij je ogen aanbrengen.","ogen"],
+["Roman Chamomile","Verdund op je polsen en in je nek tijdens je pauzes.","ooglid"],
+["Gentle Baby","Verdund op je hart terwijl je je tranen ruimte geeft.","ogen"],
+["Frankincense","Verdund achter je oren op het botje. Niet in je oor.","oren"],
+["Eucalyptus Radiata","Ruik eraan uit het flesje of gebruik het in de diffuser.","oren"],
+["Gathering","Verdund op je schouders en kruin als je je wilt afschermen.","ogen"],
+["Magnify Your Purpose","Verdund op je zonnevlecht als je aan je toekomst denkt.","ogen"],
+["German Chamomile","Verdund op je keel, aan de buitenkant.","keel"],
+["Jade Lemon","In de diffuser. Citrus niet op je huid als je daarna de zon in gaat.","keel"],
+["Lemon","In de diffuser terwijl je je stem rust geeft.","keel"],
+["PanAway","Verdund in je nek, met rustige halen naar je schouders.","nek"],
+["Acceptance","Verdund op je borst en hart.","keel"],
+["Stress Away","Rol het waar je nek overgaat in je schouders.","nekschouder"],
+["Highest Potential","Verdund op je borstbeen terwijl je rechtop gaat zitten.","nek"],
+["Awaken","Verdund op je sleutelbeenderen en de voorkant van je keel.","hals"],
+["Hinoki","Verdund op je schouders, of in de diffuser na een drukke dag.","schouders"],
+["Idaho Balsam Fir","Verdund op je schouders terwijl je de rugzak in gedachten afzet.","schouders"],
+["En-R-Gee","Laat iemand het verdund tussen je schouderbladen smeren.","schouderbladen"],
+["Deep Relief","Rol het op je schouder en masseer het zacht in.","schouders"],
+["Ylang Ylang","Verdund op je linkerschouder en hart.","linkerschouder"],
+["Ginger","Verdund op je rechterschouder. Werkt warm, dus goed verdunnen.","rechterschouder"],
+["Marjoram","Verdund op de knopen, daarna de tennisbal.","schouders"],
+["Stress Away","Rol het op je polsen en ruik eraan als je handen gaan tintelen.","handen"],
+["Black Pepper","Goed verdund op je handen. Werkt verwarmend.","handen"],
+["Release","Verdund op je handen en vingers in de ochtend.","handen"],
+["Bergamot","Verdund op je polsen. Niet in de zon met deze citrusolie.","polsen"],
+["Myrtle","Verdund in je handpalmen nadat je je vuisten hebt losgelaten.","handen"],
+["Nutmeg","Eén druppel goed verdund in je handpalmen voor een spannend moment.","handen"],
+["Valor","Verdund op je armen en ellebogen terwijl je breed staat.","ellebogen"],
+["Aroma Life","Verdund op je borst, midden op je hart.","borst"],
+["Melissa","Verdund op je borst en polsen tijdens het ademen.","hart"],
+["Breathe Again","Rol het op je borst en adem rustig naar je buik.","borst"],
+["Jasmine","Verdund op je hart en polsen.","borst"],
+["Dorado Azul","Verdund op de zijkant van je ribben.","ribben"],
+["Eucalyptus Globulus","In de diffuser of ruik eraan bij het open raam.","borst"],
+["Geranium","Verdund op je hart, als onderdeel van je zorgmoment.","borsten"],
+["Rose","Verdund op je hart terwijl je de brief schrijft.","hart"],
+["Peace & Calming","Verdund op je bovenbuik, of in de diffuser.","maag"],
+["GLF","Verdund op je bovenbuik, rechts onder je ribben.","maag"],
+["Fennel","Verdund op je buik, met de klok mee inmasseren.","buik"],
+["Ginger","Ruik eraan uit het flesje. Werkt warm, dus goed verdunnen op de huid.","maag"],
+["Citrus Fresh","In de diffuser bij je rustige moment.","maag"],
+["Vanilla","In de diffuser of verdund op je polsen als je zin hebt in iets zoets.","buik"],
+["Di-Gize","Verdund op je buik, met de klok mee.","buik"],
+["Release","Verdund op je buik voor je wandeling.","buik"],
+["Dragon Time","Verdund op je onderbuik, met een warme kruik erop.","onderbuik"],
+["Lady Sclareol","Verdund op je polsen en onderbuik.","onderbuik"],
+["Clary Sage","Verdund in je nek en op je polsen. Niet tijdens zwangerschap.","opvlieger"],
+["Patchouli","Verdund op je onderbuik, net onder je navel.","bekken"],
+["Peace & Calming","Verdund op je onderbuik, of in de diffuser.","bekken"],
+["Vetiver","Verdund op je onderrug en voetzolen.","bekken"],
+["Live Your Passion","Verdund op je onderbuik en polsen.","onderbuik"],
+["Abundance","Verdund op je onderrug terwijl je ligt.","lagerug"],
+["Forgiveness","Verdund op je zonnevlecht en hart.","middenrug"],
+["Sacred Frankincense","Verdund op je borst en bovenrug.","bovenrug"],
+["Deep Relief","Rol het langs de pijnlijke plek van bil naar been.","ischias"],
+["Northern Lights Black Spruce","Verdund op je onderrug en voetzolen.","lagerug"],
+["Trauma Life","In de diffuser, of verdund op je onderrug.","stuitje"],
+["Motivation","Verdund op je borst en polsen voordat je opstaat.","middenrug"],
+["EndoFlex","Verdund op je onderrug, aan de zijkanten.","flanken"],
+["Transformation","Verdund op je heupen voor je heupcirkels.","heupen"],
+["Copaiba","Verdund op je knieën, met warme handen inmasseren.","knieen"],
+["Lavender","Verdund op je benen of in je voetenbad.","benen"],
+["Hong Kuai","Verdund op je voetzolen voor het slapen.","voeten"],
+["Cypress","Verdund op je benen, van onder naar boven.","benen"],
+["Aroma Siez","Verdund op je kuiten voor het slapen.","kuiten"],
+["Valor","Verdund op je voetzolen.","voeten"],
+["Grounding","Verdund op je enkels en voetzolen.","enkels"],
+["Melaleuca Alternifolia (Tea Tree)","Goed verdund op de plek. Test eerst op een klein stukje huid.","huid"],
+["Joy","Verdund op je hart voordat je iets spannends gaat doen.","vlekken"],
+["Grapefruit","In de diffuser in de ochtend. Citrus niet op je huid voor de zon.","heel"],
+["Cedarwood","Verdund op je voetzolen, of in de diffuser naast je bed.","hoofd"],
+["Tranquil","Rol het op je polsen en in je nek voor het slapen.","hoofd"],
+["Valerian","Ruik eraan uit het flesje. Sterke geur, één keer ruiken is genoeg.","heel"],
+["White Angelica","Verdund op je schouders als je de deur uitgaat.","hoofdoren"],
+["Juniper","Verdund op je bovenbuik en je kaak, voordat je het gesprek ingaat.","lont"],
+["Sage","Verdund op je polsen en in je nek voor het slapen. Niet tijdens zwangerschap of bij epilepsie.","zweet"],
+["Idaho Blue Spruce","Verdund op je pijnlijke gewrichten, met warme handen inmasseren.","gewrichten"],
+["Joy","Verdund op je hart, of in de diffuser in de ochtend.","hart"],
+["Peppermint","Ruik eraan uit het flesje, of één druppel verdund in je nek.","dip"],
+["Geranium","Een paar druppels in je draagolie, na het douchen op je huid.","huid"],
+["Copaiba","Verdund op je onderarmen, met lange halen naar je handen toe.","onderarm"],
+["Brain Power","Ruik eraan uit het flesje, of in de diffuser terwijl je werkt.","hoofd"],
+["German Chamomile","Verdund op je keel en borst, een kwartier voor je gaat praten.","keel"],
+["Vetiver","Verdund op je voetzolen, daarna op blote voeten staan.","voeten"]
+];
+
+// pijnplekken op het lichaam: [x, y, achterkant?]
+const PLEK = {
+ band:[[80,30],[100,15],[120,30]], slaap1:[[119,32]], voorhoofd:[[100,24]], achterhoofd:[[100,40,1]], hoofd:[[100,32]], slapen:[[81,33],[119,33]],
+ kaak:[[88,46],[112,46]], mond:[[100,47]], gezicht:[[92,27],[108,27],[100,46]], ogen:[[93,33],[107,33]], ooglid:[[93,32]], oren:[[79,36],[121,36]], hoofdoren:[[100,30],[79,36],[121,36]],
+ keel:[[100,60]], nek:[[100,60,1]], nekschouder:[[85,69,1],[115,69,1]], hals:[[100,64]],
+ schouders:[[66,75],[134,75]], schouderbladen:[[100,86,1]], linkerschouder:[[134,75]], rechterschouder:[[66,75]],
+ handen:[[32,190],[168,190]], polsen:[[37,176],[163,176]], ellebogen:[[49,128],[151,128]],
+ borst:[[100,92]], hart:[[110,98]], ribben:[[80,114],[120,114]], borsten:[[86,96],[114,96]],
+ maag:[[100,120]], buik:[[100,138]], onderbuik:[[100,150]], bekken:[[100,163]], opvlieger:[[100,40],[100,84]],
+ lagerug:[[100,150,1]], middenrug:[[100,120,1]], bovenrug:[[100,86,1]], ischias:[[82,168,1],[64,200,1]], stuitje:[[100,172,1]], flanken:[[78,140,1],[122,140,1]],
+ heupen:[[74,168],[126,168]], knieen:[[30,198],[170,198]], benen:[[62,196],[138,196],[84,208],[116,208]], voeten:[[74,212],[126,212]], kuiten:[[50,204,1],[150,204,1]], enkels:[[90,210],[110,210]],
+ lont:[[100,120],[88,46],[112,46]], zweet:[[100,64],[100,90],[100,120]], gewrichten:[[49,128],[126,168],[170,198]], dip:[[100,120],[100,32]], onderarm:[[44,150]],
+ huid:[[50,150],[150,150],[100,108]], vlekken:[[100,64],[100,82]], heel:"all"
+};
+const CHPLEK = {1:174,2:152,3:124,4:96,5:62,6:28,7:-2};
+const KRISTAL = {"Amethist":"#8e6bb5","Fluoriet":"#7fb5a8","Sodaliet":"#3a4f8f","Blauwe chalcedoon":"#a9c3dc","Rookkwarts":"#7a6655","Bergkristal":"#dfe9ee","Seleniet":"#efebe2","Blauwe kyaniet":"#4b78a8","Amazoniet":"#6fbfae","Rhodoniet":"#d77f8f","Aquamarijn":"#8fd1d6","Maansteen":"#dcd8e8","Hematiet":"#5a5f66","Citrien":"#e8b84a","Labradoriet":"#5d7c8c","Lapis lazuli":"#2c4a9a","Rozenkwarts":"#f2b8c0","Zwarte toermalijn":"#2b2b2b","Turkoois":"#4fb8b0","Chrysocolla":"#3fa3a0","Groene aventurijn":"#5fa36a","Malachiet":"#2f8a5a","Tijgeroog":"#b07a2e","Carneool":"#d0612e","Rode jaspis":"#a33a2e","Prehniet":"#b9d18a","Jade":"#5aa774","Oranje calciet":"#f0a050","Zonnesteen":"#e8955a","Granaat":"#8a1f2e","Obsidiaan":"#1f1f24","Lepidoliet":"#b8a0c8"};
+
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cards=KAARTEN.map((k,i)=>({i,nr:i+1,zone:k[0],titel:k[1],merk:k[2],draagt:k[3],ch:k[4],kristal:k[5],thee:k[6],ritueel:k[7],olie:EXTRA[i][0],ogebruik:EXTRA[i][1],plek:EXTRA[i][2]}));
+let fz=null,fc=null,q='',shown=[],cur=0;
+try{const s=JSON.parse(localStorage.getItem('atlasF')||'{}');fz=s.fz??null;fc=s.fc??null}catch(e){}
+const save=()=>{try{localStorage.setItem('atlasF',JSON.stringify({fz,fc}))}catch(e){}};
+const dot=c=>`<span class="dot" style="background:${CHAKRAS[c].kleur}"></span>`;
+
+function chips(){
+ $('#zones').innerHTML=`<button class="chip" data-z="" aria-pressed="${fz===null}">Alle zones</button>`+ZONES.map((z,i)=>`<button class="chip" data-z="${i}" aria-pressed="${fz===i}">${esc(z)}</button>`).join('');
+ $('#chakras').innerHTML=`<button class="chip" data-c="" aria-pressed="${fc===null}">Alle chakra's</button>`+Object.entries(CHAKRAS).map(([n,c])=>`<button class="chip" data-c="${n}" aria-pressed="${fc===+n}">${dot(n)}${esc(c.naam)}</button>`).join('');
+}
+function render(){
+ const t=q.toLowerCase();
+ shown=cards.filter(c=>(fz===null||c.zone===fz)&&(fc===null||c.ch===fc)&&(!t||[c.titel,c.merk,c.draagt,c.kristal,c.thee,c.olie,c.ritueel,CHAKRAS[c.ch].naam,ZONES[c.zone]].join(' ').toLowerCase().includes(t)));
+ $('#count').textContent=shown.length===cards.length?`Alle ${cards.length} kaarten`:`${shown.length} van de ${cards.length} kaarten`;
+ if(!shown.length){$('#list').innerHTML='<p class="empty">Geen kaarten gevonden. Probeer een ander woord of zet een filter uit.</p>';return}
+ $('#list').innerHTML=ZONES.map((z,zi)=>{const cs=shown.filter(c=>c.zone===zi);if(!cs.length)return'';
+  return `<section class="zone"><h2>${esc(z)}<small>${cs.length} kaart${cs.length>1?'en':''}</small></h2><div class="grid">${cs.map(c=>`<button class="mini" data-i="${c.i}"><span class="no">Kaart ${c.nr}</span><h3>${esc(c.titel)}</h3><p>${esc(c.merk)}</p><span class="ck">${dot(c.ch)}${esc(CHAKRAS[c.ch].naam)}</span><span class="ck" style="margin-top:0;gap:4px"><span style="width:18px;display:inline-flex">${gem(c.kristal)}</span>${esc(c.kristal)} · <span style="width:18px;display:inline-flex">${fles}</span>${esc(c.olie)}</span></button>`).join('')}</div></section>`}).join('');
+}
+
+const body=(c)=>{const ck=CHAKRAS[c.ch],p=PLEK[c.plek],all=p==='all',back=!all&&p.some(q=>q[2]);
+ const ln='stroke:light-dark(#b9ab86,#8d9a8f)',bg='fill:var(--bg);stroke:var(--bg)';
+ const shapes=(st,w)=>`<circle cx="100" cy="34" r="20" style="${st}" stroke-width="${w}"/><rect x="91" y="50" width="18" height="18" style="${st}" stroke-width="${w}"/>
+ <ellipse cx="100" cy="198" rx="80" ry="20" style="${st}" stroke-width="${w}"/>
+ <path d="M66 73 Q100 63 134 73 Q141 80 139 94 L128 148 Q124 164 132 176 L68 176 Q76 164 72 148 L61 94 Q59 80 66 73 Z" style="${st}" stroke-width="${w}"/>
+ <polyline points="67,77 52,114 42,154 32,190" fill="none" style="${st};fill:none" stroke-width="${15+w}" stroke-linecap="round" stroke-linejoin="round"/>
+ <polyline points="133,77 148,114 158,154 168,190" fill="none" style="${st};fill:none" stroke-width="${15+w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+ const defs=Object.entries(CHAKRAS).map(([n,k])=>`<radialGradient id="cg${n}"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".35" stop-color="${k.kleur}"/><stop offset="1" stop-color="${k.kleur}" stop-opacity=".85"/></radialGradient><radialGradient id="ch${n}"><stop offset="0" stop-color="${k.kleur}" stop-opacity=".55"/><stop offset="1" stop-color="${k.kleur}" stop-opacity="0"/></radialGradient>`).join('');
+ const orbs=[1,2,3,4,5,6,7].map(n=>{const y=CHPLEK[n],on=n===c.ch;return on?`<circle cx="100" cy="${y}" r="24" fill="url(#ch${n})" class="pulse"/><circle cx="100" cy="${y}" r="10.5" fill="url(#cg${n})" stroke="#fff" stroke-width="1.5"/>`:`<circle cx="100" cy="${y}" r="5.5" fill="url(#cg${n})" opacity=".75"/>`}).join('');
+ const pts=all?'':p.map(q=>`<circle cx="${q[0]}" cy="${q[1]}" r="13" fill="#c0392b" opacity=".2" class="pulse"/><circle cx="${q[0]}" cy="${q[1]}" r="7.5" fill="${q[2]?'none':'#c0392b'}" fill-opacity=".85" stroke="#c0392b" stroke-width="2" ${q[2]?'stroke-dasharray="3 2"':''}/>`).join('');
+ return `<svg viewBox="0 -28 200 254" role="img" aria-label="Zittende figuur met de plek van ${esc(ck.naam)} en de pijnplek"><defs>${defs}</defs>
+ <g fill="none">${shapes(ln,3)}${shapes(bg,0)}</g>
+ <path d="M30 196 Q100 172 168 206 M46 212 Q100 222 152 194" fill="none" style="${ln}" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+ ${all?'<ellipse cx="100" cy="100" rx="96" ry="124" fill="none" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="6 5" opacity=".6"/>':''}
+ ${orbs}${pts}</svg>
+ <div class="leg"><span>${dot(c.ch)}${esc(ck.naam)}</span><span><span class="dot" style="background:#c0392b"></span>Pijnplek${back?' (achterkant)':''}${all?' (hele lijf)':''}</span></div>`};
+const gem=(naam)=>{const k=KRISTAL[naam]||'#bbb';return `<svg viewBox="0 0 34 40" aria-hidden="true"><polygon points="17,1 31,12 26,38 8,38 3,12" fill="${k}" stroke="rgba(0,0,0,.25)" stroke-width="1"/><polygon points="17,1 31,12 17,16 3,12" fill="#fff" opacity=".35"/><polygon points="17,16 26,38 8,38" fill="#000" opacity=".1"/><line x1="17" y1="16" x2="17" y2="38" stroke="#fff" stroke-opacity=".35"/></svg>`};
+const fles=`<svg viewBox="0 0 34 40" aria-hidden="true"><rect x="12" y="1" width="10" height="9" rx="2" fill="#2d4a3e"/><rect x="10" y="9" width="14" height="4" rx="1" fill="#1f2c27"/><path d="M8 17 Q8 13 12 13 H22 Q26 13 26 17 V36 Q26 39 23 39 H11 Q8 39 8 36 Z" fill="#a8641e"/><rect x="9.5" y="20" width="15" height="12" rx="1.5" fill="#f7f4ec"/><circle cx="17" cy="26" r="3" fill="#c9a84c"/></svg>`;
+const kop=`<svg viewBox="0 0 34 40" aria-hidden="true"><path d="M13 6 Q11 10 13 13 M19 5 Q17 9 19 12" fill="none" stroke="#9aa69c" stroke-width="1.6" stroke-linecap="round"/><path d="M4 17 H26 V27 Q26 35 15 35 Q4 35 4 27 Z" fill="#c9a84c"/><path d="M26 20 Q32 20 32 25 Q32 30 25 30" fill="none" stroke="#c9a84c" stroke-width="2.5"/><ellipse cx="15" cy="37" rx="13" ry="2" fill="#2d4a3e" opacity=".3"/></svg>`;
+const chs=(c)=>`<svg viewBox="0 0 34 40" aria-hidden="true"><circle cx="17" cy="20" r="14" fill="${c}" opacity=".25"/><circle cx="17" cy="20" r="8" fill="${c}"/></svg>`;
+function open(i){
+ const c=cards[i];cur=i;const ck=CHAKRAS[c.ch];
+ $('#dn').textContent=`Kaart ${c.nr} · ${ZONES[c.zone]}`;
+ $('#dt').textContent=c.titel;
+ $('#dc').innerHTML=`${dot(c.ch)}${esc(ck.naam)}`;
+ $('#db').innerHTML=`
+ <div class="dtop"><div style="display:grid;gap:18px">
+ <div class="st"><i>1</i><div><h4>Wat je opmerkt</h4><p>${esc(c.merk)}</p></div></div>
+ <div class="st"><i>2</i><div><h4>Wat het kan dragen</h4><p>${esc(c.draagt)}</p></div></div>
+ </div><div class="fig">${body(c)}</div></div>
+ <div class="st"><i>3</i><div><h4>Wat je ondersteunt</h4><div class="sup">
+ <div>${chs(ck.kleur)}<span><small>Chakra</small><b>${esc(ck.naam)}</b></span></div>
+ <div>${gem(c.kristal)}<span><small>Kristal</small><b>${esc(c.kristal)}</b></span></div>
+ <div>${kop}<span><small>Thee</small><b>${esc(c.thee)}</b></span></div>
+ <div>${fles}<span><small>Olie</small><b>${esc(c.olie)}</b></span></div></div>
+ <p class="ol"><b>Zo gebruik je de olie.</b> ${esc(c.ogebruik)}<br><span style="font-size:13px;color:var(--soft)">Twijfel je welke olie of hoeveel? Mail Sandra voor advies: info@praktijkconfident.nl</span></p>
+ <p style="font-size:14px;color:var(--soft);margin:8px 0 0">${esc(ck.thema)}.</p></div></div>
+ <div class="st"><i>4</i><div><h4>Je ritueel</h4><p class="rit">${esc(c.ritueel)}</p></div></div>`;
+ const d=$('#dlg');if(!d.open)d.showModal();d.scrollTop=0;
+}
+const pool=()=>shown.length?shown:cards;
+const step=n=>{const p=pool();let k=p.findIndex(c=>c.i===cur);k=(k+n+p.length)%p.length;open(p[k].i)};
+const rnd=()=>{const p=pool();open(p[Math.floor(Math.random()*p.length)].i)};
+
+$('#chk').innerHTML=Object.entries(CHAKRAS).map(([n,c])=>`<div class="ch" style="border-color:${c.kleur}"><h3>${n}. ${esc(c.naam)}</h3><p><b>${esc(c.plek)}</b></p><p>${esc(c.thema)}</p><button data-c="${n}">Bekijk ${cards.filter(k=>k.ch===+n).length} kaarten</button></div>`).join('');
+
+document.addEventListener('click',e=>{
+ const z=e.target.closest('[data-z]'),c=e.target.closest('[data-c]'),m=e.target.closest('.mini');
+ if(z){fz=z.dataset.z===''?null:+z.dataset.z;chips();render();save()}
+ else if(c){fc=c.dataset.c===''?null:+c.dataset.c;chips();render();save();if(c.closest('#chk'))$('.bar').scrollIntoView({behavior:'smooth'})}
+ else if(m)open(+m.dataset.i);
+});
+$('#q').addEventListener('input',e=>{q=e.target.value.trim();render()});
+$('#draw').addEventListener('click',rnd);$('#draw2').addEventListener('click',rnd);
+$('#prev').addEventListener('click',()=>step(-1));$('#next').addEventListener('click',()=>step(1));
+$('#dx').addEventListener('click',()=>$('#dlg').close());
+$('#dlg').addEventListener('click',e=>{if(e.target.id==='dlg')e.target.close()});
+document.addEventListener('keydown',e=>{if(!$('#dlg').open)return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+chips();render();
+}
+</script>
+</body>
+</html>
