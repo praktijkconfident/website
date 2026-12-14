@@ -5,6 +5,7 @@ import NieuwsbriefForm from '@/components/NieuwsbriefForm';
 import MenopauzeBanner from '@/components/MenopauzeBanner';
 import AdventBanner from '@/components/AdventBanner';
 import EbookPopup from '@/components/EbookPopup';
+import ReviewsWidget from '@/components/ReviewsWidget';
 
 export const metadata: Metadata = {
   title: 'NEI-therapie & NEI-therapeut Oisterwijk, Tilburg en omgeving',
@@ -493,6 +494,10 @@ export default function HomePage() {
         <div className="max-w-5xl mx-auto px-6 py-20">
           <p className={kicker}>Ervaringen</p>
           <h2 className={h2}>Wat anderen zeggen</h2>
+          <div className="inline-block bg-wit rounded-2xl border border-primair/10 px-6 py-4 mb-8 reveal">
+            <p className="text-primair text-sm font-bold mb-1">Gemiddelde beoordeling van mijn cliënten</p>
+            <ReviewsWidget />
+          </div>
           <div id="rrv-ervaringen-grid" className="grid gap-6 sm:grid-cols-2">
             {ervaringen.map(e => (
               <blockquote key={e.naam}

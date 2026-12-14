@@ -1,5 +1,3 @@
-import ReviewsWidget from './ReviewsWidget';
-
 const AFSPRAAK_URL = 'https://praktijkconfident.clientomgeving.nl/afspraak-maken';
 
 const links = [
@@ -21,10 +19,6 @@ export default function Footer() {
             Energetisch therapeut, ademcoach en aromatherapeut<br />
             Dille 23, 5063 EE Oisterwijk
           </p>
-          <div className="mt-5 inline-block bg-wit rounded-xl px-4 py-3">
-            <p className="text-primair text-xs font-bold mb-1">Gemiddelde beoordeling van mijn cliënten</p>
-            <ReviewsWidget />
-          </div>
         </div>
         <div>
           <p className="text-wit font-bold mb-2">Contact</p>
