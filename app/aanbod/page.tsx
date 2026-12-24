@@ -175,15 +175,8 @@ export default function AanbodPage() {
             <ul id="inzicht-lijst" className="grid gap-2 list-disc pl-5 text-tekst/80 leading-relaxed mb-8">
               {intakeResultaat.map(item => <li key={item}>{item}</li>)}
             </ul>
-            <a href="https://praktijkconfident.clientomgeving.nl/afspraak-maken" target="_blank" rel="noopener noreferrer"
-              className="inline-block bg-primair text-wit font-bold px-8 py-3 rounded-full hover:opacity-90 transition-opacity">
-              Plan een intake →
-            </a>
-            <p className="text-tekst/70 mt-5">
-              Twijfel je nog? Plan dan eerst een{' '}
-              <a href="https://praktijkconfident.clientomgeving.nl/afspraak-maken" target="_blank" rel="noopener noreferrer" className="text-primair font-semibold underline">
-                gratis belafspraak
-              </a>.
+            <p className="text-tekst/80">
+              Wil je een intake? Neem dan <a href="/contact" className="text-primair font-semibold underline">contact met me op</a>.
             </p>
           </div>
         </div>

@@ -8,8 +8,6 @@ const LICHTGROEN: [number, number, number] = [232, 240, 235]; // #e8f0eb
 const GRIJSGROEN: [number, number, number] = [122, 154, 136]; // #7a9a88
 const TEKST: [number, number, number] = [58, 58, 58];
 
-const BOEK_URL = "https://praktijkconfident.clientomgeving.nl/afspraak-maken";
-
 /** Maakt een PDF van de energiescan-uitslag en start de download. */
 export async function downloadEnergiescanPdf(scores: number[]) {
   const { jsPDF } = await import("jspdf");
@@ -185,10 +183,10 @@ export async function downloadEnergiescanPdf(scores: number[]) {
   }
 
   // ---------- Volgende stap ----------
-  ruimte(46);
+  ruimte(32);
   y += 2;
   doc.setFillColor(...LICHTGROEN);
-  doc.roundedRect(M, y, B, 42, 4, 4, "F");
+  doc.roundedRect(M, y, B, 28, 4, 4, "F");
   doc.setFont("times", "normal");
   doc.setFontSize(16);
   doc.setTextColor(...DONKERGROEN);
@@ -202,13 +200,6 @@ export async function downloadEnergiescanPdf(scores: number[]) {
     y + 17,
     { align: "center", lineHeightFactor: 1.4 }
   );
-  doc.setFillColor(...GROEN);
-  doc.roundedRect(W / 2 - 42, y + 27, 84, 9, 4.5, 4.5, "F");
-  doc.setTextColor(255, 255, 255);
-  doc.setFont("helvetica", "bold");
-  doc.setFontSize(9.5);
-  doc.text("Plan een gratis kennismakingsgesprek", W / 2, y + 32.8, { align: "center" });
-  doc.link(W / 2 - 42, y + 27, 84, 9, { url: BOEK_URL });
 
   // ---------- Voettekst op elke pagina ----------
   const paginas = doc.getNumberOfPages();

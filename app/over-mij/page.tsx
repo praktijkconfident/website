@@ -35,16 +35,6 @@ export default function OverMijPage() {
               lichaam al lang stop zegt, om weer rust in hun hoofd, ruimte voor zichzelf en
               vertrouwen in hun gevoel te vinden.
             </p>
-            <div className="flex flex-wrap gap-4 reveal">
-              <a href="https://praktijkconfident.clientomgeving.nl/afspraak-maken" target="_blank" rel="noopener noreferrer"
-                className="inline-block bg-primair text-wit font-bold px-8 py-3 rounded-full hover:opacity-90 transition-opacity">
-                Plan een intake →
-              </a>
-              <a href="https://praktijkconfident.clientomgeving.nl/afspraak-maken" target="_blank" rel="noopener noreferrer"
-                className="inline-block border border-primair text-primair font-bold px-8 py-3 rounded-full hover:bg-primair hover:text-wit transition-colors">
-                Twijfel je? Bel gratis
-              </a>
-            </div>
           </div>
           <div className="col-image portret reveal">
             <img src="/fotos/portret.jpg" alt="Sandra Pelkmans" />
@@ -146,14 +136,10 @@ export default function OverMijPage() {
             Voelt het goed? Dan zet ik graag de eerste stap met je.
           </h2>
           <p className="text-wit/80 leading-relaxed mb-8 reveal">
-            Bekijk mijn NEI-traject Rust, Ruimte &amp; Vertrouwen, of plan direct een intake.
+            Bekijk mijn NEI-traject Rust, Ruimte &amp; Vertrouwen, of neem <a href="/contact" className="text-wit font-semibold underline">contact met me op</a>.
           </p>
           <div className="flex flex-wrap justify-center gap-4 reveal">
             <a href="/#trajecten" className="hero-btn mt-0!">Bekijk de trajecten →</a>
-            <a href="https://praktijkconfident.clientomgeving.nl/afspraak-maken" target="_blank" rel="noopener noreferrer"
-              className="inline-block border-2 border-titelkleur text-titelkleur font-semibold px-8 py-3 rounded-full hover:bg-titelkleur/10 transition-colors">
-              Plan een intake
-            </a>
           </div>
         </div>
       </section>

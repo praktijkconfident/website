@@ -4,7 +4,7 @@ import ScrollReveal from '@/components/ScrollReveal';
 export const metadata: Metadata = {
   title: 'Contact',
   description:
-    'Neem contact op met Praktijk Confident in Oisterwijk voor NEI-therapie, ademcoaching of een traject. Bel, mail of maak direct een afspraak.',
+    'Neem contact op met Praktijk Confident in Oisterwijk voor NEI-therapie, ademcoaching of een traject. Bel of mail me gerust.',
 };
 
 const contactgegevens = [
@@ -75,7 +75,7 @@ export default function ContactPage() {
           <h2 className="text-2xl md:text-3xl font-bold text-primair mb-8 reveal">
             Wanneer ben ik bereikbaar?
           </h2>
-          <ul id="openingstijden-lijst" className="divide-y divide-primair/10 mb-8 max-w-md">
+          <ul id="openingstijden-lijst" className="divide-y divide-primair/10 max-w-md">
             {openingstijden.map(item => (
               <li key={item.dag} className="flex items-start justify-between py-3">
                 <span className="text-tekst/80 font-semibold">{item.dag}</span>
@@ -87,16 +87,6 @@ export default function ContactPage() {
               </li>
             ))}
           </ul>
-          <a href="https://praktijkconfident.clientomgeving.nl/afspraak-maken" target="_blank" rel="noopener noreferrer"
-            className="hero-btn mt-0! reveal">
-            Plan een intake →
-          </a>
-          <p className="text-tekst/70 mt-6 reveal">
-            Twijfel je nog? Plan dan eerst een{' '}
-            <a href="https://praktijkconfident.clientomgeving.nl/afspraak-maken" target="_blank" rel="noopener noreferrer" className="text-primair font-semibold underline">
-              gratis belafspraak
-            </a>.
-          </p>
         </div>
       </section>
 

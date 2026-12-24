@@ -25,7 +25,6 @@ export default function EnergiescanResultaat({ scores }: { scores: number[] }) {
     <div style={{ maxWidth: 560, margin: "0 auto", padding: "2rem 1.5rem 3rem", fontFamily: "Inter, sans-serif", color: "#2a2a2a" }}>
       <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap');
-        .es-cta-primair:hover { background: #3d6b55 !important; }
         .es-dienst-link:hover { background: #d4e8da !important; }
         .es-pdf-knop:hover { background: #e8f0eb !important; }
       `}</style>
@@ -107,20 +106,6 @@ export default function EnergiescanResultaat({ scores }: { scores: number[] }) {
         <p style={{ fontSize: "0.87rem", color: "#5a7a68", lineHeight: 1.65, marginBottom: "1.25rem" }}>
           Samen kijken we waar jouw energie lekt en hoe je vanuit plezier en genieten weer in balans komt.
         </p>
-        <a
-          className="es-cta-primair"
-          href="https://praktijkconfident.clientomgeving.nl/afspraak-maken"
-          target="_blank"
-          rel="noreferrer"
-          style={{
-            display: "block", background: "#5c8a72", color: "white", border: "none",
-            borderRadius: 50, padding: "0.9rem 2rem", fontSize: "0.95rem",
-            fontFamily: "Inter, sans-serif", fontWeight: 500, cursor: "pointer",
-            textDecoration: "none", marginBottom: "1rem", transition: "background 0.2s",
-          }}
-        >
-          Plan een gratis kennismakingsgesprek
-        </a>
         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: "0.6rem", marginTop: "0.5rem" }}>
           {["NEI-therapie", "Ademcoaching", "Aromatherapie"].map((dienst) => (
             <a

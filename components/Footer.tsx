@@ -1,5 +1,3 @@
-const AFSPRAAK_URL = 'https://praktijkconfident.clientomgeving.nl/afspraak-maken';
-
 const links = [
   { href: '/', label: 'Home' },
   { href: '/over-mij', label: 'Over mij' },
@@ -24,10 +22,7 @@ export default function Footer() {
           <p className="text-wit font-bold mb-2">Contact</p>
           <p className="leading-relaxed">
             <a href="tel:0655912311" className="hover:text-wit">06 55 91 23 11</a><br />
-            <a href="mailto:info@praktijkconfident.nl" className="hover:text-wit">info@praktijkconfident.nl</a><br />
-            <a href={AFSPRAAK_URL} target="_blank" rel="noopener noreferrer" className="hover:text-wit underline">
-              Plan een afspraak
-            </a>
+            <a href="mailto:info@praktijkconfident.nl" className="hover:text-wit">info@praktijkconfident.nl</a>
           </p>
         </div>
         <div>

@@ -16,8 +16,6 @@ export const metadata: Metadata = {
   },
 };
 
-const AFSPRAAK_URL = 'https://praktijkconfident.clientomgeving.nl/afspraak-maken';
-
 const tickerItems = [
   'Ik voel meer rust in mijn lichaam',
   'Ik heb meer zelfvertrouwen',
@@ -38,18 +36,13 @@ const voorJouAls = [
 const stappen = [
   {
     nr: '1',
-    titel: 'Twijfel je nog? Bel gratis',
-    tekst: 'Weet je nog niet of dit bij je past? Plan een gratis belafspraak. Je vertelt wat er speelt en je stelt je vragen. Het is geheel vrijblijvend.',
-  },
-  {
-    nr: '2',
     titel: 'Intake van 90 minuten',
     tekst: 'Weet je dat je aan jezelf wilt werken? Dan start je met een intake. We staan stil bij jouw verhaal en gaan meteen praktisch aan de slag. Zo voel je direct wat mijn manier van werken voor jou kan betekenen.',
     prijs: '€142,50',
     prijsUitleg: 'Een volwaardige sessie van 90 minuten, waarin je direct aan de slag gaat.',
   },
   {
-    nr: '3',
+    nr: '2',
     titel: 'Jouw traject',
     tekst: 'Voelt het goed van beide kanten? Dan kiezen we samen voor een traject van 3 of 6 maanden en plannen we direct de afspraken in.',
   },
@@ -182,7 +175,7 @@ const vragen = [
   },
   {
     v: 'Hoe begin ik?',
-    a: 'Weet je dat je aan jezelf wilt werken? Dan start je met een intake van 90 minuten (€142,50). Twijfel je nog? Plan dan eerst een gratis belafspraak.',
+    a: 'Weet je dat je aan jezelf wilt werken? Dan start je met een intake van 90 minuten (€142,50). Neem hiervoor contact met me op.',
   },
   {
     v: 'Kies ik voor 3 of 6 maanden?',
@@ -223,16 +216,6 @@ export default function HomePage() {
               Rust, Ruimte &amp; Vertrouwen is een NEI-traject van 3 of 6 maanden. Voor als je moe
               bent, slecht slaapt in de overgang en eindelijk weer tijd wilt maken voor jezelf.
             </p>
-            <div className="flex flex-wrap gap-4 mb-4 reveal">
-              <a href={AFSPRAAK_URL} target="_blank" rel="noopener noreferrer"
-                className="inline-block bg-primair text-wit font-bold px-8 py-3 rounded-full hover:opacity-90 transition-opacity">
-                Plan een intake →
-              </a>
-              <a href={AFSPRAAK_URL} target="_blank" rel="noopener noreferrer"
-                className="inline-block border border-primair text-primair font-bold px-8 py-3 rounded-full hover:bg-primair hover:text-wit transition-colors">
-                Twijfel je? Bel gratis
-              </a>
-            </div>
             <p className="text-tekst/60 text-sm mb-8 reveal">
               Eerst kijken waar je staat? <a href="#energiescan" className="underline hover:text-primair">Doe de gratis energiescan</a>
             </p>
@@ -350,10 +333,10 @@ export default function HomePage() {
             <h2 className={h2}>Wat kun je verwachten als je de stap zet?</h2>
             <p className="text-tekst/80 leading-relaxed reveal">
               Je weet misschien nog niet precies hoe het gaat. Is het iets voor mij? Die vraag
-              snap ik. Daarom zijn er twee manieren om te beginnen.
+              snap ik. Daarom beginnen we altijd met een intake.
             </p>
           </div>
-          <div id="rrv-stappen-grid" className="grid gap-6 sm:grid-cols-3">
+          <div id="rrv-stappen-grid" className="grid gap-6 sm:grid-cols-2 max-w-3xl mx-auto">
             {stappen.map(st => (
               <div key={st.nr} className="bg-wit rounded-2xl p-8 border border-primair/10 flex flex-col">
                 <span className="w-10 h-10 rounded-full bg-primair text-wit font-bold flex items-center justify-center mb-4">{st.nr}</span>
@@ -363,16 +346,6 @@ export default function HomePage() {
                 {st.prijsUitleg && <p className="text-sm text-tekst/60 mt-1">{st.prijsUitleg}</p>}
               </div>
             ))}
-          </div>
-          <div className="flex flex-wrap justify-center gap-4 mt-10 reveal">
-            <a href={AFSPRAAK_URL} target="_blank" rel="noopener noreferrer"
-              className="inline-block bg-primair text-wit font-bold px-8 py-3 rounded-full hover:opacity-90 transition-opacity">
-              Plan een intake →
-            </a>
-            <a href={AFSPRAAK_URL} target="_blank" rel="noopener noreferrer"
-              className="inline-block border border-primair text-primair font-bold px-8 py-3 rounded-full hover:bg-primair hover:text-wit transition-colors">
-              Gratis belafspraak
-            </a>
           </div>
         </div>
       </section>
@@ -399,10 +372,6 @@ export default function HomePage() {
                 </ul>
                 <p className="text-3xl font-bold text-primair mt-auto">{t.prijs}</p>
                 <p className="text-sm text-tekst/60 mb-5">{t.prijsUitleg}</p>
-                <a href={AFSPRAAK_URL} target="_blank" rel="noopener noreferrer"
-                  className="inline-block text-center bg-primair text-wit font-bold px-6 py-3 rounded-full hover:opacity-90 transition-opacity">
-                  Begin met een intake →
-                </a>
                 <p className="text-sm text-tekst/60 mt-3 text-center">
                   Intake al gehad?{' '}
                   <a href={t.shop} target="_blank" rel="noopener noreferrer" className="font-bold text-primair hover:underline">
@@ -551,20 +520,10 @@ export default function HomePage() {
           <h2 className="text-2xl md:text-3xl font-bold text-wit mb-6 reveal">
             Je hoeft het niet alleen te doen. We beginnen gewoon.
           </h2>
-          <p className="text-wit/80 leading-relaxed mb-8 reveal">
-            Weet je dat je aan jezelf wilt werken? Plan dan een intake. Twijfel je nog? In een
-            gratis telefonisch overleg kijken we samen wat jij nodig hebt.
-            Het is geheel vrijblijvend.
+          <p className="text-wit/80 leading-relaxed reveal">
+            Weet je dat je aan jezelf wilt werken? Neem dan{' '}
+            <a href="/contact" className="text-wit font-semibold underline">contact met me op</a>.
           </p>
-          <div className="flex flex-wrap justify-center gap-4 reveal">
-            <a href={AFSPRAAK_URL} target="_blank" rel="noopener noreferrer" className="hero-btn mt-0!">
-              Plan een intake →
-            </a>
-            <a href={AFSPRAAK_URL} target="_blank" rel="noopener noreferrer"
-              className="inline-block border-2 border-titelkleur text-titelkleur font-semibold px-8 py-3 rounded-full hover:bg-titelkleur/10 transition-colors">
-              Gratis belafspraak
-            </a>
-          </div>
         </div>
       </section>
 
