@@ -51,7 +51,6 @@ const aanbod = [
   {
     titel: 'Ademcoaching',
     beschrijving: 'Je adem als natuurlijke rem op stress en overprikkeling. Als ademcoach in Oisterwijk, Tilburg en omgeving leer ik je opnieuw rustig en ontspannen ademen via de neus, zodat je zenuwstelsel meer veiligheid en rust ervaart, wat ook klachten rondom de overgang (perimenopauze, menopauze of postmenopauze) kan verminderen.',
-    url: 'https://praktijkconfident.kennis.shop/pay/ademcoaching',
   },
   {
     titel: 'Human design',
@@ -196,14 +195,12 @@ export default function AanbodPage() {
                   {'prijs' in item && <span className="text-xl font-bold text-primair">{item.prijs}</span>}
                 </div>
                 <p className="text-tekst/70 leading-relaxed mb-6 flex-1">{item.beschrijving}</p>
-                {item.url ? (
+                {item.url && (
                   <a href={item.url}
                     {...(item.url.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                     className="font-bold text-primair hover:underline">
                     {item.url.startsWith('/') ? 'Bekijk het traject →' : 'Meer info →'}
                   </a>
-                ) : (
-                  <span className="font-bold text-tekst/50">Binnenkort beschikbaar</span>
                 )}
               </div>
             ))}
