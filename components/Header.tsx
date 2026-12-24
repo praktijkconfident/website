@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 // ← Vul hier jouw Kennis Shop URL in (bijv. 'https://jouwbedrijf.kennis.shop')
 // Laat leeg ('') als je nog geen Kennis Shop hebt of geen link wilt tonen.
-const KENNIS_SHOP_URL = 'https://praktijkconfident.kennis.shop';
+const KENNIS_SHOP_URL: string = '';
 
 const navLinks = [
   { href: '/',         label: 'Home'     },
