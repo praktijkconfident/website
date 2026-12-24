@@ -93,7 +93,6 @@ const trajecten = [
     ],
     prijs: '€395',
     prijsUitleg: 'Voor 3 maanden begeleiding, alles inbegrepen.',
-    shop: 'https://praktijkconfident.kennis.shop/pay/basis-instap-traject-rust-ruimte-vertrouwen',
   },
   {
     label: 'NEI-traject · 6 maanden · verdieping',
@@ -108,7 +107,6 @@ const trajecten = [
     ],
     prijs: '€750',
     prijsUitleg: 'Voor 6 maanden begeleiding, alles inbegrepen.',
-    shop: 'https://praktijkconfident.kennis.shop/pay/verdiepend-traject-rust-ruimte-vertrouwen',
   },
 ];
 
@@ -371,13 +369,7 @@ export default function HomePage() {
                   {t.punten.map(p => <li key={p}>{p}</li>)}
                 </ul>
                 <p className="text-3xl font-bold text-primair mt-auto">{t.prijs}</p>
-                <p className="text-sm text-tekst/60 mb-5">{t.prijsUitleg}</p>
-                <p className="text-sm text-tekst/60 mt-3 text-center">
-                  Intake al gehad?{' '}
-                  <a href={t.shop} target="_blank" rel="noopener noreferrer" className="font-bold text-primair hover:underline">
-                    Boek hier je traject
-                  </a>
-                </p>
+                <p className="text-sm text-tekst/60">{t.prijsUitleg}</p>
               </div>
             ))}
           </div>
